@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --font-quicksand: "Quicksand", sans-serif;
+
+  --color-defaultBlackV1: #141414;
+  --color-RedV1: #F8455A;
+  --color-blackV2: #2B2828
+
+}
+
+@font-face {
+  font-family: 'Quicksand';
+  src: url('./assets/fonts/Quicksand-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+}
+
