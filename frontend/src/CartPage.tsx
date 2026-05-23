@@ -4,10 +4,15 @@ import { useCartStore } from "./store/useCartStore";
 
 export const CartPage = () => {
   const cart = useCartStore((state) => state.cart);
+
   const addToCart = useCartStore((state) => state.addToCart);
+
   const decreaseQuantity = useCartStore((state) => state.decreaseQuantity);
+
   const removeFromCart = useCartStore((state) => state.removeFromCart);
+
   const clearCart = useCartStore((state) => state.clearCart);
+
   const totalPrice = useCartStore((state) => state.totalPrice);
 
   if (cart.length === 0) {
@@ -29,7 +34,11 @@ export const CartPage = () => {
 
         <button
           type="button"
-          onClick={clearCart}
+          onClick={() => {
+            clearCart();
+
+            localStorage.removeItem("cart-storage");
+          }}
           className="px-6 py-3 rounded-3xl bg-red-500 text-white text-xl font-bold hover:bg-red-600 active:scale-95 duration-200"
         >
           Очистить
@@ -53,6 +62,9 @@ export const CartPage = () => {
                   src={item.imageUrl}
                   alt={item.title}
                   className="w-44 h-56 object-cover rounded-3xl"
+                  onError={(e) => {
+                    e.currentTarget.src = "/images/z1.png";
+                  }}
                 />
               </Link>
 
@@ -66,11 +78,12 @@ export const CartPage = () => {
                 <p className="text-3xl font-bold mt-3">
                   {finalPrice.toLocaleString("ru-RU")}₽
                 </p>
+
                 <Link
-                  to="/checkout"
-                  className="h-16 px-10 rounded-3xl bg-red-500 text-white text-2xl font-bold flex items-center justify-center hover:bg-red-600 active:scale-95 duration-200"
+                  to={`/checkout?modelId=${item.id}`}
+                  className="mt-4 h-16 px-10 rounded-3xl bg-red-500 text-white text-2xl font-bold flex items-center justify-center hover:bg-red-600 active:scale-95 duration-200 w-fit"
                 >
-                  Оформить заказ
+                  Купить этот товар
                 </Link>
               </div>
 

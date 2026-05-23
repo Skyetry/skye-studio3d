@@ -1,0 +1,121 @@
+basePath: /
+definitions:
+  main.AuthUserResponse:
+    properties:
+      email:
+        example: test@mail.com
+        type: string
+      name:
+        example: skye
+        type: string
+      role:
+        example: admin
+        type: string
+    type: object
+  main.ErrorResponse:
+    properties:
+      error:
+        example: invalid credentials
+        type: string
+    type: object
+  main.LoginRequest:
+    properties:
+      email:
+        example: test@mail.com
+        type: string
+      password:
+        example: "123456"
+        type: string
+    type: object
+  main.LoginResponse:
+    properties:
+      token:
+        example: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+        type: string
+      user:
+        $ref: '#/definitions/main.AuthUserResponse'
+    type: object
+  main.MessageResponse:
+    properties:
+      message:
+        example: user created
+        type: string
+    type: object
+  main.RegisterRequest:
+    properties:
+      email:
+        example: test@mail.com
+        type: string
+      name:
+        example: skye
+        type: string
+      password:
+        example: "123456"
+        type: string
+    type: object
+host: localhost:8080
+info:
+  contact: {}
+  description: API для регистрации и авторизации пользователей.
+  title: Skye Studio3D Auth API
+  version: "1.0"
+paths:
+  /auth/login:
+    post:
+      consumes:
+      - application/json
+      description: Проверяет email и пароль, возвращает JWT-токен и данные пользователя
+      parameters:
+      - description: Данные входа
+        in: body
+        name: input
+        required: true
+        schema:
+          $ref: '#/definitions/main.LoginRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/main.LoginResponse'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/main.ErrorResponse'
+        "401":
+          description: Unauthorized
+          schema:
+            $ref: '#/definitions/main.ErrorResponse'
+      summary: Авторизация пользователя
+      tags:
+      - auth
+  /auth/register:
+    post:
+      consumes:
+      - application/json
+      description: Создаёт нового пользователя с ролью user
+      parameters:
+      - description: Данные регистрации
+        in: body
+        name: input
+        required: true
+        schema:
+          $ref: '#/definitions/main.RegisterRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/main.MessageResponse'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/main.ErrorResponse'
+      summary: Регистрация пользователя
+      tags:
+      - auth
+schemes:
+- http
+swagger: "2.0"

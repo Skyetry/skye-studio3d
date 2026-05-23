@@ -11,9 +11,15 @@ type CartStore = {
   cart: CartItem[];
 
   addToCart: (model: ModelCard) => void;
+
   decreaseQuantity: (id: number) => void;
+
+  removeOneFromCart: (id: number) => void;
+
   removeFromCart: (id: number) => void;
+
   clearCart: () => void;
+
   totalPrice: () => number;
 };
 
@@ -64,7 +70,26 @@ export const useCartStore = create<CartStore>()(
                   }
                 : item
             )
-            .filter((item) => item.quantity > 0),
+            .filter(
+              (item) => item.quantity > 0
+            ),
+        }));
+      },
+
+      removeOneFromCart: (id) => {
+        set((state) => ({
+          cart: state.cart
+            .map((item) =>
+              item.id === id
+                ? {
+                    ...item,
+                    quantity: item.quantity - 1,
+                  }
+                : item
+            )
+            .filter(
+              (item) => item.quantity > 0
+            ),
         }));
       },
 
@@ -83,14 +108,21 @@ export const useCartStore = create<CartStore>()(
       },
 
       totalPrice: () => {
-        return get().cart.reduce((acc, item) => {
-          const finalPrice =
-            item.isDiscounted && item.discountPrice
-              ? item.discountPrice
-              : item.price;
+        return get().cart.reduce(
+          (acc, item) => {
+            const finalPrice =
+              item.isDiscounted &&
+              item.discountPrice
+                ? item.discountPrice
+                : item.price;
 
-          return acc + finalPrice * item.quantity;
-        }, 0);
+            return (
+              acc +
+              finalPrice * item.quantity
+            );
+          },
+          0
+        );
       },
     }),
     {

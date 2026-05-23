@@ -9,8 +9,10 @@ type Order struct {
 }
 
 type OrderItem struct {
-	ID       int `json:"id"`
-	ModelID  int `json:"modelId"`
-	Quantity int `json:"quantity"`
-	Price    int `json:"price"`
+	ID       int    `json:"id"`
+	ModelID  int    `json:"modelId"`
+	Title    string `json:"title"`
+	ImageURL string `json:"imageUrl"`
+	Quantity int    `json:"quantity"`
+	Price    int    `json:"price"`
 }

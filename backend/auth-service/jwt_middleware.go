@@ -6,6 +6,7 @@ import (
 
 	"github.com/gin-gonic/gin"
 	"github.com/golang-jwt/jwt/v5"
+	"go.uber.org/zap"
 )
 
 func AuthMiddleware() gin.HandlerFunc {
@@ -13,6 +14,11 @@ func AuthMiddleware() gin.HandlerFunc {
 		authHeader := c.GetHeader("Authorization")
 
 		if authHeader == "" {
+			Logger.Warn("missing authorization header",
+				zap.String("path", c.Request.URL.Path),
+				zap.String("client_ip", c.ClientIP()),
+			)
+
 			c.JSON(http.StatusUnauthorized, gin.H{
 				"error": "missing token",
 			})
@@ -20,12 +26,20 @@ func AuthMiddleware() gin.HandlerFunc {
 			return
 		}
 
-		tokenString := strings.Replace(
-			authHeader,
-			"Bearer ",
-			"",
-			1,
-		)
+		if !strings.HasPrefix(authHeader, "Bearer ") {
+			Logger.Warn("invalid authorization header format",
+				zap.String("path", c.Request.URL.Path),
+				zap.String("client_ip", c.ClientIP()),
+			)
+
+			c.JSON(http.StatusUnauthorized, gin.H{
+				"error": "invalid token format",
+			})
+			c.Abort()
+			return
+		}
+
+		tokenString := strings.TrimPrefix(authHeader, "Bearer ")
 
 		token, err := jwt.Parse(
 			tokenString,
@@ -35,12 +49,23 @@ func AuthMiddleware() gin.HandlerFunc {
 		)
 
 		if err != nil || !token.Valid {
+			Logger.Warn("invalid jwt token",
+				zap.String("path", c.Request.URL.Path),
+				zap.String("client_ip", c.ClientIP()),
+				zap.Error(err),
+			)
+
 			c.JSON(http.StatusUnauthorized, gin.H{
 				"error": "invalid token",
 			})
 			c.Abort()
 			return
 		}
+
+		Logger.Info("jwt token accepted",
+			zap.String("path", c.Request.URL.Path),
+			zap.String("client_ip", c.ClientIP()),
+		)
 
 		c.Next()
 	}

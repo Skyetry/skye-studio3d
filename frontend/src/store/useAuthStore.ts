@@ -1,29 +1,12 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 
-type Role = 'user' | 'developer';
+import {
+  loginRequest,
+  registerRequest,
+} from '../api/authApi';
 
-type User = {
-  name: string;
-  email: string;
-  password: string;
-  role: Role;
-};
-
-const users: User[] = [
-  {
-    name: 'Обычный пользователь',
-    email: 'user@mail.com',
-    password: '123456',
-    role: 'user',
-  },
-  {
-    name: 'Разработчик',
-    email: 'dev@mail.com',
-    password: '123456',
-    role: 'developer',
-  },
-];
+type Role = 'user' | 'developer' | 'admin';
 
 type SafeUser = {
   name: string;
@@ -33,124 +16,113 @@ type SafeUser = {
 
 type AuthStore = {
   user: SafeUser | null;
-
+  token: string | null;
   isAuth: boolean;
-
   error: string;
 
   login: (
     email: string,
     password: string
-  ) => boolean;
+  ) => Promise<boolean>;
 
   register: (
     name: string,
     email: string,
     password: string
-  ) => boolean;
+  ) => Promise<boolean>;
 
   logout: () => void;
 };
 
-export const useAuthStore =
-  create<AuthStore>()(
-    persist(
-      (set) => ({
-        user: null,
+export const useAuthStore = create<AuthStore>()(
+  persist(
+    (set) => ({
+      user: null,
+      token: null,
+      isAuth: false,
+      error: '',
 
-        isAuth: false,
-
-        error: '',
-
-        login: (email, password) => {
-          const foundUser = users.find(
-            (user) =>
-              user.email === email &&
-              user.password === password
+      login: async (email, password) => {
+        try {
+          const data = await loginRequest(
+            email,
+            password
           );
 
-          if (!foundUser) {
-            set({
-              error:
-                'Неверная почта или пароль',
-            });
-
-            return false;
-          }
-
-          const safeUser: SafeUser = {
-            name: foundUser.name,
-            email: foundUser.email,
-            role: foundUser.role,
-          };
-
           set({
-            user: safeUser,
-
+            user: data.user,
+            token: data.token,
             isAuth: true,
-
             error: '',
           });
 
           return true;
-        },
-
-        register: (
-          name,
-          email,
-          password
-        ) => {
-          if (
-            !name ||
-            !email ||
-            !password
-          ) {
-            set({
-              error:
-                'Заполните все поля',
-            });
-
-            return false;
-          }
-
-          if (password.length < 6) {
-            set({
-              error:
-                'Пароль должен быть минимум 6 символов',
-            });
-
-            return false;
-          }
-
-          const safeUser: SafeUser = {
-            name,
-            email,
-            role: 'user',
-          };
-
-          set({
-            user: safeUser,
-
-            isAuth: true,
-
-            error: '',
-          });
-
-          return true;
-        },
-
-        logout: () => {
+        } catch (error) {
           set({
             user: null,
-
+            token: null,
             isAuth: false,
+            error:
+              error instanceof Error
+                ? error.message
+                : 'Ошибка входа',
+          });
 
+          return false;
+        }
+      },
+
+      register: async (
+        name,
+        email,
+        password
+      ) => {
+        try {
+          await registerRequest(
+            name,
+            email,
+            password
+          );
+
+          const data = await loginRequest(
+            email,
+            password
+          );
+
+          set({
+            user: data.user,
+            token: data.token,
+            isAuth: true,
             error: '',
           });
-        },
-      }),
-      {
-        name: 'auth-storage',
-      }
-    )
-  );
+
+          return true;
+        } catch (error) {
+          set({
+            user: null,
+            token: null,
+            isAuth: false,
+            error:
+              error instanceof Error
+                ? error.message
+                : 'Ошибка регистрации',
+          });
+
+          return false;
+        }
+      },
+
+      logout: () => {
+        set({
+          user: null,
+          token: null,
+          isAuth: false,
+          error: '',
+        });
+      },
+    }),
+    {
+      name: 'auth-storage',
+    }
+  )
+);

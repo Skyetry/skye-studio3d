@@ -13,6 +13,7 @@ type AuthButtonProps = {
   user: {
     name: string;
     email: string;
+    role?: string;
   } | null;
 
   onOpenAuth: () => void;
@@ -35,6 +36,15 @@ const AuthButton = ({
         >
           👤
         </Link>
+
+        {(user.role === 'admin' || user.role === 'developer') && (
+          <Link
+            to="/admin"
+            className="px-5 py-3 rounded-3xl bg-black text-white hover:bg-gray-800 active:scale-95 duration-200"
+          >
+            Админ
+          </Link>
+        )}
 
         <button
           type="button"
@@ -99,19 +109,24 @@ export const Header = () => {
       );
   }, []);
 
-  const handleAuthSubmit = () => {
-    if (isRegister) {
-      register(name, email, password);
-    } else {
-      login(email, password);
-    }
+const handleAuthSubmit = async () => {
+  let success = false;
 
-    setIsAuthOpen(false);
+  if (isRegister) {
+    success = await register(name, email, password);
+  } else {
+    success = await login(email, password);
+  }
 
-    setName('');
-    setEmail('');
-    setPassword('');
-  };
+  if (!success) {
+    return;
+  }
+
+  setIsAuthOpen(false);
+  setName('');
+  setEmail('');
+  setPassword('');
+};
 
   const authButtonProps = {
     isAuth,

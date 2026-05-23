@@ -3,14 +3,14 @@ package main
 import (
 	"context"
 
-	"github.com/jackc/pgx/v5/pgxpool"
+	"go.uber.org/zap"
 )
 
 type UserRepository struct {
-	DB *pgxpool.Pool
+	DB DBTX
 }
 
-func NewUserRepository(db *pgxpool.Pool) *UserRepository {
+func NewUserRepository(db DBTX) *UserRepository {
 	return &UserRepository{DB: db}
 }
 
@@ -34,7 +34,21 @@ func (r *UserRepository) CreateUser(user User) error {
 		user.Role,
 	)
 
-	return err
+	if err != nil {
+		Logger.Error("failed to insert user",
+			zap.String("email", user.Email),
+			zap.String("role", user.Role),
+			zap.Error(err),
+		)
+		return err
+	}
+
+	Logger.Info("user inserted into database",
+		zap.String("email", user.Email),
+		zap.String("role", user.Role),
+	)
+
+	return nil
 }
 
 func (r *UserRepository) GetByEmail(email string) (*User, error) {
@@ -64,6 +78,10 @@ func (r *UserRepository) GetByEmail(email string) (*User, error) {
 	)
 
 	if err != nil {
+		Logger.Debug("failed to get user by email",
+			zap.String("email", email),
+			zap.Error(err),
+		)
 		return nil, err
 	}
 

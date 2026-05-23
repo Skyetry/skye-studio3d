@@ -3,14 +3,14 @@ package main
 import (
 	"context"
 
-	"github.com/jackc/pgx/v5/pgxpool"
+	"go.uber.org/zap"
 )
 
 type CustomOrderRepository struct {
-	DB *pgxpool.Pool
+	DB DBTX
 }
 
-func NewCustomOrderRepository(db *pgxpool.Pool) *CustomOrderRepository {
+func NewCustomOrderRepository(db DBTX) *CustomOrderRepository {
 	return &CustomOrderRepository{DB: db}
 }
 
@@ -34,7 +34,21 @@ func (r *CustomOrderRepository) CreateCustomOrder(order CustomOrder) error {
 		order.Status,
 	)
 
-	return err
+	if err != nil {
+		Logger.Error("failed to insert custom order",
+			zap.String("user_email", order.UserEmail),
+			zap.String("status", order.Status),
+			zap.Error(err),
+		)
+		return err
+	}
+
+	Logger.Info("custom order inserted into database",
+		zap.String("user_email", order.UserEmail),
+		zap.String("status", order.Status),
+	)
+
+	return nil
 }
 
 func (r *CustomOrderRepository) GetCustomOrdersByEmail(email string) ([]CustomOrder, error) {
@@ -51,6 +65,10 @@ func (r *CustomOrderRepository) GetCustomOrdersByEmail(email string) ([]CustomOr
 	)
 
 	if err != nil {
+		Logger.Error("failed to query custom orders by email",
+			zap.String("email", email),
+			zap.Error(err),
+		)
 		return nil, err
 	}
 
@@ -70,10 +88,22 @@ func (r *CustomOrderRepository) GetCustomOrdersByEmail(email string) ([]CustomOr
 		)
 
 		if err != nil {
+			Logger.Error("failed to scan custom order row",
+				zap.String("email", email),
+				zap.Error(err),
+			)
 			return nil, err
 		}
 
 		orders = append(orders, order)
+	}
+
+	if err := rows.Err(); err != nil {
+		Logger.Error("custom orders rows error",
+			zap.String("email", email),
+			zap.Error(err),
+		)
+		return nil, err
 	}
 
 	return orders, nil

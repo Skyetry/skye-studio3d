@@ -1,0 +1,120 @@
+2026-05-21T15:36:36.750+0400	INFO	orders-service/main.go:17	starting orders service
+2026-05-21T15:36:36.813+0400	INFO	orders-service/postgres.go:25	postgres connection pool created
+2026-05-21T15:36:36.814+0400	INFO	orders-service/main.go:25	database connected
+2026-05-21T15:36:36.814+0400	INFO	orders-service/main.go:46	orders service running	{"url": "http://localhost:8082"}
+2026-05-21T15:36:47.403+0400	INFO	orders-service/order_handler.go:64	get orders by email request	{"email": "test@mail.com"}
+2026-05-21T15:36:47.440+0400	INFO	orders-service/order_handler.go:81	orders fetched	{"email": "test@mail.com", "count": 3}
+2026-05-21T15:36:47.441+0400	INFO	orders-service/request_logger.go:16	http request	{"method": "GET", "path": "/orders", "status": 200, "client_ip": "::1", "duration": 0.0380687}
+2026-05-21T15:36:47.499+0400	INFO	orders-service/request_logger.go:16	http request	{"method": "GET", "path": "/favicon.ico", "status": 404, "client_ip": "::1", "duration": 0}
+2026-05-21T15:40:13.261+0400	INFO	orders-service/order_handler.go:64	get orders by email request	{"email": "test2@mail.com"}
+2026-05-21T15:40:13.262+0400	INFO	orders-service/custom_order_handler.go:59	get custom orders by email request	{"email": "test2@mail.com"}
+2026-05-21T15:40:13.263+0400	INFO	orders-service/order_handler.go:81	orders fetched	{"email": "test2@mail.com", "count": 0}
+2026-05-21T15:40:13.263+0400	INFO	orders-service/request_logger.go:16	http request	{"method": "GET", "path": "/orders", "status": 200, "client_ip": "::1", "duration": 0.001669}
+2026-05-21T15:40:13.263+0400	INFO	orders-service/custom_order_handler.go:76	custom orders fetched	{"email": "test2@mail.com", "count": 0}
+2026-05-21T15:40:13.263+0400	INFO	orders-service/request_logger.go:16	http request	{"method": "GET", "path": "/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0012486}
+2026-05-21T15:40:13.264+0400	INFO	orders-service/order_handler.go:64	get orders by email request	{"email": "test2@mail.com"}
+2026-05-21T15:40:13.264+0400	INFO	orders-service/order_handler.go:81	orders fetched	{"email": "test2@mail.com", "count": 0}
+2026-05-21T15:40:13.264+0400	INFO	orders-service/request_logger.go:16	http request	{"method": "GET", "path": "/orders", "status": 200, "client_ip": "::1", "duration": 0.0005238}
+2026-05-21T15:40:13.265+0400	INFO	orders-service/custom_order_handler.go:59	get custom orders by email request	{"email": "test2@mail.com"}
+2026-05-21T15:40:13.265+0400	INFO	orders-service/custom_order_handler.go:76	custom orders fetched	{"email": "test2@mail.com", "count": 0}
+2026-05-21T15:40:13.265+0400	INFO	orders-service/request_logger.go:16	http request	{"method": "GET", "path": "/custom-orders", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:42:55.213+0400	INFO	orders-service/main.go:27	starting orders service
+2026-05-21T16:42:55.263+0400	INFO	orders-service/postgres.go:25	postgres connection pool created
+2026-05-21T16:42:55.263+0400	INFO	orders-service/main.go:35	database connected
+2026-05-21T16:42:55.264+0400	INFO	orders-service/main.go:58	orders service running	{"url": "http://localhost:8082"}
+2026-05-21T16:43:02.351+0400	INFO	orders-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/index.html", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:02.386+0400	INFO	orders-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-ui.css", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:02.387+0400	INFO	orders-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/index.css", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:02.389+0400	INFO	orders-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-ui-standalone-preset.js", "status": 200, "client_ip": "::1", "duration": 0.0005194}
+2026-05-21T16:43:02.390+0400	INFO	orders-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-initializer.js", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:02.393+0400	INFO	orders-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-ui-bundle.js", "status": 200, "client_ip": "::1", "duration": 0.0052417}
+2026-05-21T16:43:02.496+0400	INFO	orders-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/doc.json", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:02.530+0400	INFO	orders-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/favicon-32x32.png", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:52:29.945+0400	INFO	orders-service/main.go:23	starting orders service
+2026-05-21T22:52:30.101+0400	INFO	orders-service/postgres.go:25	postgres connection pool created
+2026-05-21T22:52:30.101+0400	INFO	orders-service/main.go:31	database connected
+2026-05-21T22:52:30.102+0400	INFO	orders-service/main.go:43	orders service running	{"url": "http://localhost:8082"}
+2026-05-21T22:53:12.983+0400	INFO	orders-service/order_handler.go:91	get orders by email request	{"email": "test@mail.com"}
+2026-05-21T22:53:12.984+0400	INFO	orders-service/custom_order_handler.go:86	get custom orders by email request	{"email": "test@mail.com"}
+2026-05-21T22:53:13.027+0400	INFO	orders-service/order_handler.go:108	orders fetched	{"email": "test@mail.com", "count": 3}
+2026-05-21T22:53:13.027+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/orders", "status": 200, "client_ip": "::1", "duration": 0.0439001}
+2026-05-21T22:53:13.027+0400	INFO	orders-service/custom_order_handler.go:103	custom orders fetched	{"email": "test@mail.com", "count": 1}
+2026-05-21T22:53:13.027+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0428771}
+2026-05-21T22:53:13.028+0400	INFO	orders-service/order_handler.go:91	get orders by email request	{"email": "test@mail.com"}
+2026-05-21T22:53:13.029+0400	INFO	orders-service/custom_order_handler.go:86	get custom orders by email request	{"email": "test@mail.com"}
+2026-05-21T22:53:13.029+0400	INFO	orders-service/custom_order_handler.go:103	custom orders fetched	{"email": "test@mail.com", "count": 1}
+2026-05-21T22:53:13.029+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0005419}
+2026-05-21T22:53:13.030+0400	INFO	orders-service/order_handler.go:108	orders fetched	{"email": "test@mail.com", "count": 3}
+2026-05-21T22:53:13.030+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/orders", "status": 200, "client_ip": "::1", "duration": 0.0021331}
+2026-05-21T22:53:48.161+0400	INFO	orders-service/order_handler.go:91	get orders by email request	{"email": "test@mail.com"}
+2026-05-21T22:53:48.161+0400	INFO	orders-service/custom_order_handler.go:86	get custom orders by email request	{"email": "test@mail.com"}
+2026-05-21T22:53:48.163+0400	INFO	orders-service/custom_order_handler.go:103	custom orders fetched	{"email": "test@mail.com", "count": 1}
+2026-05-21T22:53:48.163+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0017181}
+2026-05-21T22:53:48.164+0400	INFO	orders-service/custom_order_handler.go:86	get custom orders by email request	{"email": "test@mail.com"}
+2026-05-21T22:53:48.164+0400	INFO	orders-service/custom_order_handler.go:103	custom orders fetched	{"email": "test@mail.com", "count": 1}
+2026-05-21T22:53:48.164+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/custom-orders", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:53:48.164+0400	INFO	orders-service/order_handler.go:108	orders fetched	{"email": "test@mail.com", "count": 3}
+2026-05-21T22:53:48.164+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/orders", "status": 200, "client_ip": "::1", "duration": 0.0030327}
+2026-05-21T22:53:48.165+0400	INFO	orders-service/order_handler.go:91	get orders by email request	{"email": "test@mail.com"}
+2026-05-21T22:53:48.166+0400	INFO	orders-service/order_handler.go:108	orders fetched	{"email": "test@mail.com", "count": 3}
+2026-05-21T22:53:48.166+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/orders", "status": 200, "client_ip": "::1", "duration": 0.0006857}
+2026-05-21T22:59:18.695+0400	INFO	orders-service/order_handler.go:91	get orders by email request	{"email": "test@mail.com"}
+2026-05-21T22:59:18.695+0400	INFO	orders-service/custom_order_handler.go:86	get custom orders by email request	{"email": "test@mail.com"}
+2026-05-21T22:59:18.695+0400	INFO	orders-service/custom_order_handler.go:103	custom orders fetched	{"email": "test@mail.com", "count": 1}
+2026-05-21T22:59:18.696+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.000524}
+2026-05-21T22:59:18.697+0400	INFO	orders-service/custom_order_handler.go:86	get custom orders by email request	{"email": "test@mail.com"}
+2026-05-21T22:59:18.697+0400	INFO	orders-service/custom_order_handler.go:103	custom orders fetched	{"email": "test@mail.com", "count": 1}
+2026-05-21T22:59:18.697+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0006335}
+2026-05-21T22:59:18.697+0400	INFO	orders-service/order_handler.go:108	orders fetched	{"email": "test@mail.com", "count": 3}
+2026-05-21T22:59:18.697+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/orders", "status": 200, "client_ip": "::1", "duration": 0.0021873}
+2026-05-21T22:59:18.698+0400	INFO	orders-service/order_handler.go:91	get orders by email request	{"email": "test@mail.com"}
+2026-05-21T22:59:18.699+0400	INFO	orders-service/order_handler.go:108	orders fetched	{"email": "test@mail.com", "count": 3}
+2026-05-21T22:59:18.699+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/orders", "status": 200, "client_ip": "::1", "duration": 0.0017134}
+2026-05-21T22:59:44.827+0400	INFO	orders-service/order_handler.go:91	get orders by email request	{"email": "test@mail.com"}
+2026-05-21T22:59:44.827+0400	INFO	orders-service/custom_order_handler.go:86	get custom orders by email request	{"email": "test@mail.com"}
+2026-05-21T22:59:44.828+0400	INFO	orders-service/custom_order_handler.go:103	custom orders fetched	{"email": "test@mail.com", "count": 1}
+2026-05-21T22:59:44.828+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.000644}
+2026-05-21T22:59:44.828+0400	INFO	orders-service/order_handler.go:108	orders fetched	{"email": "test@mail.com", "count": 3}
+2026-05-21T22:59:44.828+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/orders", "status": 200, "client_ip": "::1", "duration": 0.0012301}
+2026-05-21T22:59:44.828+0400	INFO	orders-service/custom_order_handler.go:86	get custom orders by email request	{"email": "test@mail.com"}
+2026-05-21T22:59:44.829+0400	INFO	orders-service/custom_order_handler.go:103	custom orders fetched	{"email": "test@mail.com", "count": 1}
+2026-05-21T22:59:44.829+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0005254}
+2026-05-21T22:59:44.830+0400	INFO	orders-service/order_handler.go:91	get orders by email request	{"email": "test@mail.com"}
+2026-05-21T22:59:44.830+0400	INFO	orders-service/order_handler.go:108	orders fetched	{"email": "test@mail.com", "count": 3}
+2026-05-21T22:59:44.830+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/orders", "status": 200, "client_ip": "::1", "duration": 0.0005773}
+2026-05-21T23:00:35.163+0400	INFO	orders-service/order_handler.go:91	get orders by email request	{"email": "test@mail.com"}
+2026-05-21T23:00:35.164+0400	INFO	orders-service/order_handler.go:108	orders fetched	{"email": "test@mail.com", "count": 3}
+2026-05-21T23:00:35.164+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/orders", "status": 200, "client_ip": "::1", "duration": 0.0011047}
+2026-05-21T23:00:35.166+0400	INFO	orders-service/custom_order_handler.go:86	get custom orders by email request	{"email": "test@mail.com"}
+2026-05-21T23:00:35.166+0400	INFO	orders-service/order_handler.go:91	get orders by email request	{"email": "test@mail.com"}
+2026-05-21T23:00:35.166+0400	INFO	orders-service/custom_order_handler.go:103	custom orders fetched	{"email": "test@mail.com", "count": 1}
+2026-05-21T23:00:35.166+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/custom-orders", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T23:00:35.167+0400	INFO	orders-service/order_handler.go:108	orders fetched	{"email": "test@mail.com", "count": 3}
+2026-05-21T23:00:35.167+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/orders", "status": 200, "client_ip": "::1", "duration": 0.001077}
+2026-05-21T23:00:35.167+0400	INFO	orders-service/custom_order_handler.go:86	get custom orders by email request	{"email": "test@mail.com"}
+2026-05-21T23:00:35.167+0400	INFO	orders-service/custom_order_handler.go:103	custom orders fetched	{"email": "test@mail.com", "count": 1}
+2026-05-21T23:00:35.167+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/custom-orders", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T23:00:39.499+0400	INFO	orders-service/custom_order_handler.go:86	get custom orders by email request	{"email": "test@mail.com"}
+2026-05-21T23:00:39.499+0400	INFO	orders-service/order_handler.go:91	get orders by email request	{"email": "test@mail.com"}
+2026-05-21T23:00:39.500+0400	INFO	orders-service/custom_order_handler.go:103	custom orders fetched	{"email": "test@mail.com", "count": 1}
+2026-05-21T23:00:39.500+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0010053}
+2026-05-21T23:00:39.501+0400	INFO	orders-service/custom_order_handler.go:86	get custom orders by email request	{"email": "test@mail.com"}
+2026-05-21T23:00:39.501+0400	INFO	orders-service/custom_order_handler.go:103	custom orders fetched	{"email": "test@mail.com", "count": 1}
+2026-05-21T23:00:39.501+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/custom-orders", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T23:00:39.503+0400	INFO	orders-service/order_handler.go:108	orders fetched	{"email": "test@mail.com", "count": 3}
+2026-05-21T23:00:39.503+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/orders", "status": 200, "client_ip": "::1", "duration": 0.0034234}
+2026-05-21T23:00:39.504+0400	INFO	orders-service/order_handler.go:91	get orders by email request	{"email": "test@mail.com"}
+2026-05-21T23:00:39.504+0400	INFO	orders-service/order_handler.go:108	orders fetched	{"email": "test@mail.com", "count": 3}
+2026-05-21T23:00:39.504+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/orders", "status": 200, "client_ip": "::1", "duration": 0.0005251}
+2026-05-21T23:02:19.379+0400	INFO	orders-service/order_handler.go:91	get orders by email request	{"email": "test@mail.com"}
+2026-05-21T23:02:19.380+0400	INFO	orders-service/custom_order_handler.go:86	get custom orders by email request	{"email": "test@mail.com"}
+2026-05-21T23:02:19.380+0400	INFO	orders-service/custom_order_handler.go:103	custom orders fetched	{"email": "test@mail.com", "count": 1}
+2026-05-21T23:02:19.380+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0005104}
+2026-05-21T23:02:19.381+0400	INFO	orders-service/order_handler.go:108	orders fetched	{"email": "test@mail.com", "count": 3}
+2026-05-21T23:02:19.381+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/orders", "status": 200, "client_ip": "::1", "duration": 0.0015759}
+2026-05-21T23:02:19.381+0400	INFO	orders-service/custom_order_handler.go:86	get custom orders by email request	{"email": "test@mail.com"}
+2026-05-21T23:02:19.381+0400	INFO	orders-service/custom_order_handler.go:103	custom orders fetched	{"email": "test@mail.com", "count": 1}
+2026-05-21T23:02:19.381+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.000511}
+2026-05-21T23:02:19.381+0400	INFO	orders-service/order_handler.go:91	get orders by email request	{"email": "test@mail.com"}
+2026-05-21T23:02:19.383+0400	INFO	orders-service/order_handler.go:108	orders fetched	{"email": "test@mail.com", "count": 3}
+2026-05-21T23:02:19.383+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/orders", "status": 200, "client_ip": "::1", "duration": 0.0011882}

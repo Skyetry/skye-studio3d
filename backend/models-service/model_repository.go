@@ -3,14 +3,14 @@ package main
 import (
 	"context"
 
-	"github.com/jackc/pgx/v5/pgxpool"
+	"go.uber.org/zap"
 )
 
 type ModelRepository struct {
-	DB *pgxpool.Pool
+	DB DBTX
 }
 
-func NewModelRepository(db *pgxpool.Pool) *ModelRepository {
+func NewModelRepository(db DBTX) *ModelRepository {
 	return &ModelRepository{DB: db}
 }
 
@@ -23,9 +23,9 @@ func (r *ModelRepository) GetAllModels() ([]Model, error) {
 
 	rows, err := r.DB.Query(context.Background(), query)
 	if err != nil {
+		Logger.Error("failed to query all models", zap.Error(err))
 		return nil, err
 	}
-
 	defer rows.Close()
 
 	models := []Model{}
@@ -47,10 +47,16 @@ func (r *ModelRepository) GetAllModels() ([]Model, error) {
 		)
 
 		if err != nil {
+			Logger.Error("failed to scan model row", zap.Error(err))
 			return nil, err
 		}
 
 		models = append(models, model)
+	}
+
+	if err := rows.Err(); err != nil {
+		Logger.Error("models rows error", zap.Error(err))
+		return nil, err
 	}
 
 	return models, nil
@@ -84,6 +90,10 @@ func (r *ModelRepository) GetModelByID(id int) (*Model, error) {
 	)
 
 	if err != nil {
+		Logger.Warn("failed to query model by id",
+			zap.Int("model_id", id),
+			zap.Error(err),
+		)
 		return nil, err
 	}
 
@@ -100,9 +110,12 @@ func (r *ModelRepository) GetModelsByCategory(category string) ([]Model, error) 
 
 	rows, err := r.DB.Query(context.Background(), query, category)
 	if err != nil {
+		Logger.Error("failed to query models by category",
+			zap.String("category", category),
+			zap.Error(err),
+		)
 		return nil, err
 	}
-
 	defer rows.Close()
 
 	models := []Model{}
@@ -124,10 +137,22 @@ func (r *ModelRepository) GetModelsByCategory(category string) ([]Model, error) 
 		)
 
 		if err != nil {
+			Logger.Error("failed to scan model row by category",
+				zap.String("category", category),
+				zap.Error(err),
+			)
 			return nil, err
 		}
 
 		models = append(models, model)
+	}
+
+	if err := rows.Err(); err != nil {
+		Logger.Error("models by category rows error",
+			zap.String("category", category),
+			zap.Error(err),
+		)
+		return nil, err
 	}
 
 	return models, nil

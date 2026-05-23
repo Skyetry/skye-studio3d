@@ -1,0 +1,861 @@
+2026-05-21T15:32:34.315+0400	INFO	models-service/main.go:17	starting models service
+2026-05-21T15:32:34.363+0400	INFO	models-service/postgres.go:25	postgres connection pool created
+2026-05-21T15:32:34.363+0400	INFO	models-service/main.go:25	database connected
+2026-05-21T15:32:34.364+0400	INFO	models-service/main.go:39	models service running	{"url": "http://localhost:8081"}
+2026-05-21T15:39:40.517+0400	INFO	models-service/model_handler.go:34	get all models request
+2026-05-21T15:39:40.518+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "characters"}
+2026-05-21T15:39:40.519+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "architectures"}
+2026-05-21T15:39:40.519+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "locations"}
+2026-05-21T15:39:40.519+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "items"}
+2026-05-21T15:39:40.520+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "", "count": 54}
+2026-05-21T15:39:40.520+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "transport"}
+2026-05-21T15:39:40.520+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0033067}
+2026-05-21T15:39:40.521+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "transport", "count": 9}
+2026-05-21T15:39:40.521+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0012457}
+2026-05-21T15:39:40.522+0400	INFO	models-service/model_handler.go:34	get all models request
+2026-05-21T15:39:40.522+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "", "count": 54}
+2026-05-21T15:39:40.522+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000525}
+2026-05-21T15:39:40.523+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "transport"}
+2026-05-21T15:39:40.523+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "transport", "count": 9}
+2026-05-21T15:39:40.524+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005112}
+2026-05-21T15:39:40.524+0400	INFO	models-service/model_handler.go:34	get all models request
+2026-05-21T15:39:40.524+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "", "count": 54}
+2026-05-21T15:39:40.524+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005171}
+2026-05-21T15:39:40.525+0400	INFO	models-service/model_handler.go:34	get all models request
+2026-05-21T15:39:40.525+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "", "count": 54}
+2026-05-21T15:39:40.525+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T15:39:40.572+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T15:39:40.572+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0535735}
+2026-05-21T15:39:40.572+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "locations", "count": 10}
+2026-05-21T15:39:40.572+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0535735}
+2026-05-21T15:39:40.573+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "architectures"}
+2026-05-21T15:39:40.573+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "locations"}
+2026-05-21T15:39:40.574+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T15:39:40.574+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010046}
+2026-05-21T15:39:40.574+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "locations", "count": 10}
+2026-05-21T15:39:40.574+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010046}
+2026-05-21T15:39:40.580+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "characters", "count": 15}
+2026-05-21T15:39:40.580+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0615389}
+2026-05-21T15:39:40.581+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "characters"}
+2026-05-21T15:39:40.581+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "characters", "count": 15}
+2026-05-21T15:39:40.581+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005057}
+2026-05-21T15:39:40.668+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "items", "count": 9}
+2026-05-21T15:39:40.668+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.1498805}
+2026-05-21T15:39:40.669+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "items"}
+2026-05-21T15:39:40.669+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "items", "count": 9}
+2026-05-21T15:39:40.669+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T15:40:46.196+0400	INFO	models-service/model_handler.go:34	get all models request
+2026-05-21T15:40:46.196+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "", "count": 54}
+2026-05-21T15:40:46.196+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005039}
+2026-05-21T15:40:46.196+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "characters"}
+2026-05-21T15:40:46.197+0400	INFO	models-service/model_handler.go:34	get all models request
+2026-05-21T15:40:46.197+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "characters", "count": 15}
+2026-05-21T15:40:46.197+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005183}
+2026-05-21T15:40:46.197+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "", "count": 54}
+2026-05-21T15:40:46.197+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005202}
+2026-05-21T15:40:46.198+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "architectures"}
+2026-05-21T15:40:46.198+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "items"}
+2026-05-21T15:40:46.198+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T15:40:46.198+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "locations"}
+2026-05-21T15:40:46.198+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T15:40:46.198+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "items", "count": 9}
+2026-05-21T15:40:46.199+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000504}
+2026-05-21T15:40:46.199+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "locations", "count": 10}
+2026-05-21T15:40:46.199+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000504}
+2026-05-21T15:40:46.202+0400	INFO	models-service/model_handler.go:34	get all models request
+2026-05-21T15:40:46.202+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "transport"}
+2026-05-21T15:40:46.202+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "characters"}
+2026-05-21T15:40:46.202+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "", "count": 54}
+2026-05-21T15:40:46.202+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "transport", "count": 9}
+2026-05-21T15:40:46.202+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T15:40:46.202+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T15:40:46.202+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "characters", "count": 15}
+2026-05-21T15:40:46.203+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005058}
+2026-05-21T15:40:46.203+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "architectures"}
+2026-05-21T15:40:46.203+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "items"}
+2026-05-21T15:40:46.203+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "locations"}
+2026-05-21T15:40:46.203+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T15:40:46.203+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005266}
+2026-05-21T15:40:46.203+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "items", "count": 9}
+2026-05-21T15:40:46.203+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "locations", "count": 10}
+2026-05-21T15:40:46.203+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005266}
+2026-05-21T15:40:46.203+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005266}
+2026-05-21T15:40:46.207+0400	INFO	models-service/model_handler.go:34	get all models request
+2026-05-21T15:40:46.207+0400	INFO	models-service/model_handler.go:28	get models by category request	{"category": "transport"}
+2026-05-21T15:40:46.207+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "", "count": 54}
+2026-05-21T15:40:46.208+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005066}
+2026-05-21T15:40:46.208+0400	INFO	models-service/model_handler.go:51	models fetched	{"category": "transport", "count": 9}
+2026-05-21T15:40:46.208+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005066}
+2026-05-21T16:37:56.837+0400	INFO	models-service/main.go:27	starting models service
+2026-05-21T16:37:56.889+0400	INFO	models-service/postgres.go:25	postgres connection pool created
+2026-05-21T16:37:56.889+0400	INFO	models-service/main.go:35	database connected
+2026-05-21T16:37:56.890+0400	INFO	models-service/main.go:51	models service running	{"url": "http://localhost:8081"}
+2026-05-21T16:41:42.941+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T16:41:42.942+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T16:41:42.942+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T16:41:42.942+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T16:41:42.943+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T16:41:42.943+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T16:41:42.944+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T16:41:42.944+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0033617}
+2026-05-21T16:41:42.947+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T16:41:42.947+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T16:41:42.948+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005543}
+2026-05-21T16:41:42.949+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T16:41:42.949+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T16:41:42.950+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0006165}
+2026-05-21T16:41:42.950+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T16:41:42.950+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T16:41:42.950+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:41:43.016+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T16:41:43.017+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0736897}
+2026-05-21T16:41:43.017+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T16:41:43.018+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T16:41:43.019+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0014643}
+2026-05-21T16:41:43.029+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T16:41:43.029+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0863199}
+2026-05-21T16:41:43.030+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T16:41:43.031+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T16:41:43.031+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0004268}
+2026-05-21T16:41:43.036+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T16:41:43.036+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0937097}
+2026-05-21T16:41:43.036+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T16:41:43.037+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T16:41:43.037+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0011775}
+2026-05-21T16:41:43.045+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T16:41:43.045+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.103818}
+2026-05-21T16:41:43.046+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T16:41:43.047+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T16:41:43.047+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010388}
+2026-05-21T16:41:43.089+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T16:41:43.089+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.1476226}
+2026-05-21T16:41:43.090+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T16:41:43.090+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T16:41:43.090+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:41:49.481+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T16:41:49.482+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T16:41:49.482+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000504}
+2026-05-21T16:41:49.482+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T16:41:49.482+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T16:41:49.482+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:12.207+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/index.html", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:12.234+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-ui.css", "status": 200, "client_ip": "::1", "duration": 0.0005074}
+2026-05-21T16:43:12.234+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/index.css", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:12.237+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-initializer.js", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:12.237+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-ui-standalone-preset.js", "status": 200, "client_ip": "::1", "duration": 0.0006436}
+2026-05-21T16:43:12.242+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-ui-bundle.js", "status": 200, "client_ip": "::1", "duration": 0.0054577}
+2026-05-21T16:43:12.330+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/doc.json", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:12.337+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/favicon-32x32.png", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:54:13.270+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T16:54:13.270+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T16:54:13.271+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T16:54:13.271+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T16:54:13.271+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T16:54:13.271+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005146}
+2026-05-21T16:54:13.271+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005146}
+2026-05-21T16:54:13.271+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T16:54:13.271+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000556}
+2026-05-21T16:54:13.272+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T16:54:13.272+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T16:54:13.272+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T16:54:13.272+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T16:54:13.272+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:54:13.272+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T16:54:13.272+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005903}
+2026-05-21T16:54:13.272+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T16:54:13.272+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005903}
+2026-05-21T16:54:13.276+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T16:54:13.276+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T16:54:13.276+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T16:54:13.276+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T16:54:13.276+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:54:13.276+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005045}
+2026-05-21T16:54:13.277+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T16:54:13.277+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T16:54:13.277+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T16:54:13.277+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T16:54:13.278+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T16:54:13.277+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:54:13.277+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T16:54:13.277+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T16:54:13.278+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000504}
+2026-05-21T16:54:13.278+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T16:54:13.278+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010956}
+2026-05-21T16:54:13.278+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010956}
+2026-05-21T16:54:13.281+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T16:54:13.281+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T16:54:13.282+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000697}
+2026-05-21T16:54:13.283+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T16:54:13.283+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T16:54:13.283+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:54:13.606+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T16:54:13.606+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T16:54:13.606+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005075}
+2026-05-21T16:54:13.607+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T16:54:13.607+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T16:54:13.607+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:54:47.773+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T16:54:47.774+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T16:54:47.774+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005055}
+2026-05-21T16:54:49.622+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T16:54:49.623+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T16:54:49.623+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005029}
+2026-05-21T16:54:50.453+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T16:54:50.453+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T16:54:50.453+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:54:52.094+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T16:54:52.094+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T16:54:52.095+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005048}
+2026-05-21T16:54:55.492+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T16:54:55.492+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T16:54:55.492+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005044}
+2026-05-21T16:55:01.719+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T16:55:01.719+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T16:55:01.720+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000999}
+2026-05-21T16:55:08.391+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T16:55:08.391+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T16:55:08.391+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005133}
+2026-05-21T16:55:08.736+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T16:55:08.736+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T16:55:08.737+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005055}
+2026-05-21T16:55:10.169+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T16:55:10.169+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T16:55:10.169+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T16:55:10.169+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005034}
+2026-05-21T16:55:10.169+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T16:55:10.170+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T16:55:10.170+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T16:55:10.170+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010149}
+2026-05-21T16:55:10.170+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T16:55:10.170+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T16:55:10.170+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T16:55:10.170+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T16:55:10.170+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T16:55:10.170+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005115}
+2026-05-21T16:55:10.170+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:55:10.170+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T16:55:10.170+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005594}
+2026-05-21T16:55:10.170+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005594}
+2026-05-21T16:55:10.174+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T16:55:10.174+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T16:55:10.174+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T16:55:10.174+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T16:55:10.174+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:55:10.174+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T16:55:10.174+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T16:55:10.174+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T16:55:10.174+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0006975}
+2026-05-21T16:55:10.174+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0006975}
+2026-05-21T16:55:10.174+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T16:55:10.174+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T16:55:10.175+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T16:55:10.175+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T16:55:10.175+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0012168}
+2026-05-21T16:55:10.175+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005193}
+2026-05-21T16:55:10.175+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T16:55:10.175+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005221}
+2026-05-21T16:55:10.179+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T16:55:10.179+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T16:55:10.179+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:55:10.179+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T16:55:10.179+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T16:55:10.179+0400	INFO	models-service/request_logger.go:16	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:52:47.273+0400	INFO	models-service/main.go:23	starting models service
+2026-05-21T22:52:47.326+0400	INFO	models-service/postgres.go:25	postgres connection pool created
+2026-05-21T22:52:47.326+0400	INFO	models-service/main.go:31	database connected
+2026-05-21T22:52:47.326+0400	INFO	models-service/main.go:39	models service running	{"url": "http://localhost:8081"}
+2026-05-21T22:53:01.741+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:53:01.742+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:53:01.743+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:53:01.743+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:53:01.744+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T22:53:01.744+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T22:53:01.744+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T22:53:01.744+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0030543}
+2026-05-21T22:53:01.744+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T22:53:01.744+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005299}
+2026-05-21T22:53:01.746+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:53:01.747+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:53:01.747+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T22:53:01.747+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005182}
+2026-05-21T22:53:01.747+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T22:53:01.747+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005235}
+2026-05-21T22:53:01.748+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:53:01.748+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:53:01.748+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0006082}
+2026-05-21T22:53:01.748+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:53:01.749+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:53:01.749+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0006173}
+2026-05-21T22:53:01.787+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T22:53:01.787+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0432111}
+2026-05-21T22:53:01.788+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:53:01.788+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0451423}
+2026-05-21T22:53:01.788+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T22:53:01.788+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:53:01.788+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T22:53:01.789+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:53:01.789+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000532}
+2026-05-21T22:53:01.789+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000532}
+2026-05-21T22:53:01.790+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T22:53:01.790+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0465043}
+2026-05-21T22:53:01.791+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T22:53:01.791+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T22:53:01.791+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005136}
+2026-05-21T22:53:01.794+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:53:01.794+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0522485}
+2026-05-21T22:53:01.795+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:53:01.795+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:53:01.795+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:53:09.753+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:53:09.754+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:53:09.754+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005537}
+2026-05-21T22:53:09.754+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:53:09.754+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:53:09.754+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:53:10.235+0400	INFO	models-service/model_handler.go:94	get model by id request	{"model_id": 18}
+2026-05-21T22:53:10.236+0400	INFO	models-service/model_handler.go:109	model fetched	{"model_id": 18, "title": "Architecture"}
+2026-05-21T22:53:10.236+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models/18", "status": 200, "client_ip": "::1", "duration": 0.0008555}
+2026-05-21T22:53:10.238+0400	INFO	models-service/model_handler.go:94	get model by id request	{"model_id": 18}
+2026-05-21T22:53:10.238+0400	INFO	models-service/model_handler.go:109	model fetched	{"model_id": 18, "title": "Architecture"}
+2026-05-21T22:53:10.238+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models/18", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:53:10.243+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:53:10.243+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:53:10.244+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000504}
+2026-05-21T22:53:10.244+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:53:10.244+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:53:10.244+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005232}
+2026-05-21T22:57:15.816+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:57:15.816+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:57:15.817+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0012269}
+2026-05-21T22:57:15.818+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:57:15.818+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:57:15.818+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T22:57:15.818+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T22:57:15.818+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:57:15.819+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T22:57:15.819+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:57:15.819+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005273}
+2026-05-21T22:57:15.819+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005273}
+2026-05-21T22:57:15.819+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:57:15.819+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005273}
+2026-05-21T22:57:15.819+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T22:57:15.819+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010465}
+2026-05-21T22:57:15.819+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:57:15.819+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005192}
+2026-05-21T22:57:15.822+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T22:57:15.822+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T22:57:15.822+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005061}
+2026-05-21T22:57:15.822+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:57:15.822+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:57:15.823+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T22:57:15.823+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:57:15.823+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T22:57:15.823+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:57:15.823+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010446}
+2026-05-21T22:57:15.823+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:57:15.823+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005164}
+2026-05-21T22:57:15.823+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010446}
+2026-05-21T22:57:15.823+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:57:15.824+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:57:15.824+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005945}
+2026-05-21T22:57:15.824+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:57:15.824+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0011608}
+2026-05-21T22:57:15.828+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T22:57:15.828+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T22:57:15.829+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T22:57:15.829+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T22:57:15.829+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0006968}
+2026-05-21T22:57:15.829+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0006968}
+2026-05-21T22:57:24.007+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:57:24.007+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:57:24.007+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:57:24.008+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:57:24.008+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:57:24.008+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0006355}
+2026-05-21T22:57:24.008+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T22:57:24.008+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:57:24.008+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0006355}
+2026-05-21T22:57:24.008+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T22:57:24.008+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0006355}
+2026-05-21T22:57:24.008+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T22:57:24.008+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T22:57:24.008+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005251}
+2026-05-21T22:57:24.008+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005251}
+2026-05-21T22:57:24.008+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T22:57:24.009+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T22:57:24.009+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005268}
+2026-05-21T22:57:24.012+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:57:24.012+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:57:24.012+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:57:24.012+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T22:57:24.012+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:57:24.012+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:57:24.013+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005032}
+2026-05-21T22:57:24.013+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005032}
+2026-05-21T22:57:24.013+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:57:24.013+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T22:57:24.013+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005032}
+2026-05-21T22:57:24.013+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T22:57:24.013+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T22:57:24.013+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005032}
+2026-05-21T22:57:24.013+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T22:57:24.013+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T22:57:24.014+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005253}
+2026-05-21T22:57:24.014+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.001047}
+2026-05-21T22:57:24.017+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:57:24.017+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:57:24.018+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005035}
+2026-05-21T22:57:24.018+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:57:24.018+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:57:24.018+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:57:30.793+0400	INFO	models-service/model_handler.go:94	get model by id request	{"model_id": 8}
+2026-05-21T22:57:30.794+0400	INFO	models-service/model_handler.go:109	model fetched	{"model_id": 8, "title": "Foxy"}
+2026-05-21T22:57:30.794+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models/8", "status": 200, "client_ip": "::1", "duration": 0.0009255}
+2026-05-21T22:57:30.794+0400	INFO	models-service/model_handler.go:94	get model by id request	{"model_id": 8}
+2026-05-21T22:57:30.795+0400	INFO	models-service/model_handler.go:109	model fetched	{"model_id": 8, "title": "Foxy"}
+2026-05-21T22:57:30.795+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models/8", "status": 200, "client_ip": "::1", "duration": 0.0006389}
+2026-05-21T22:57:30.798+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:57:30.798+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:57:30.798+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:57:30.799+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:57:30.799+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:57:30.800+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005247}
+2026-05-21T22:57:34.713+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:57:34.713+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:57:34.713+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:57:34.713+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005053}
+2026-05-21T22:57:34.714+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T22:57:34.714+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:57:34.714+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T22:57:34.714+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T22:57:34.714+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:57:34.714+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010388}
+2026-05-21T22:57:34.714+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T22:57:34.714+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T22:57:34.714+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:57:34.714+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:57:34.714+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T22:57:34.714+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000635}
+2026-05-21T22:57:34.714+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000635}
+2026-05-21T22:57:34.714+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000635}
+2026-05-21T22:57:34.717+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:57:34.717+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:57:34.717+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:57:34.718+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:57:34.718+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:57:34.718+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:57:34.718+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T22:57:34.719+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T22:57:34.719+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005202}
+2026-05-21T22:57:34.719+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T22:57:34.719+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:57:34.719+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T22:57:34.719+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:57:34.720+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:57:34.720+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0007539}
+2026-05-21T22:57:34.720+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T22:57:34.720+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T22:57:34.720+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005666}
+2026-05-21T22:57:34.720+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:57:34.721+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:57:34.721+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005277}
+2026-05-21T22:57:34.722+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:57:34.722+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:57:34.722+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:57:38.948+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:57:38.948+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:57:38.948+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0006647}
+2026-05-21T22:57:38.949+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:57:38.949+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:57:38.949+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:57:38.949+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:57:38.949+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:57:38.949+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005266}
+2026-05-21T22:57:38.950+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:57:38.950+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:57:38.950+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T22:57:38.950+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:57:38.951+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T22:57:38.951+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T22:57:38.951+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0007898}
+2026-05-21T22:57:38.951+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T22:57:38.951+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:57:38.953+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T22:57:38.953+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:57:38.953+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T22:57:38.953+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:57:38.954+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:57:38.954+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0006115}
+2026-05-21T22:57:38.955+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:57:38.955+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:57:38.955+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:57:38.955+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:57:38.955+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:57:38.955+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:57:38.957+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:57:38.957+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:57:38.957+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:57:38.957+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T22:57:38.957+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T22:57:38.957+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0006246}
+2026-05-21T22:57:38.960+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T22:57:38.960+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T22:57:38.960+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T22:57:38.960+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:57:38.961+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T22:57:38.961+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010047}
+2026-05-21T22:58:03.289+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:58:03.290+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:58:03.290+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005294}
+2026-05-21T22:58:03.290+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:58:03.290+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:58:03.290+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:58:19.664+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:58:19.664+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:58:19.664+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:58:19.664+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T22:58:19.664+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:58:19.665+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:58:19.665+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T22:58:19.665+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:58:19.665+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T22:58:19.665+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005624}
+2026-05-21T22:58:19.665+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005624}
+2026-05-21T22:58:19.665+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T22:58:19.665+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005624}
+2026-05-21T22:58:19.665+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T22:58:19.665+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005624}
+2026-05-21T22:58:19.665+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005266}
+2026-05-21T22:58:19.665+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T22:58:19.665+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005266}
+2026-05-21T22:58:19.668+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:58:19.668+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:58:19.668+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:58:19.669+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000568}
+2026-05-21T22:58:19.669+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:58:19.669+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000568}
+2026-05-21T22:58:19.669+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:58:19.669+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T22:58:19.670+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T22:58:19.670+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T22:58:19.670+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:58:19.670+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T22:58:19.670+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005212}
+2026-05-21T22:58:19.670+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T22:58:19.670+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005212}
+2026-05-21T22:58:19.670+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T22:58:19.670+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005132}
+2026-05-21T22:58:19.670+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005132}
+2026-05-21T22:58:19.674+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:58:19.674+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:58:19.675+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005062}
+2026-05-21T22:58:19.675+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:58:19.675+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:58:19.675+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005817}
+2026-05-21T22:59:14.666+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:59:14.666+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:59:14.666+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:59:14.666+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:59:14.666+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T22:59:14.666+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T22:59:14.667+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:59:14.667+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0011023}
+2026-05-21T22:59:14.667+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0011023}
+2026-05-21T22:59:14.667+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T22:59:14.667+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:59:14.667+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T22:59:14.667+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T22:59:14.667+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.001047}
+2026-05-21T22:59:14.667+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.001047}
+2026-05-21T22:59:14.667+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.001047}
+2026-05-21T22:59:14.667+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T22:59:14.667+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005266}
+2026-05-21T22:59:14.672+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:59:14.672+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:59:14.672+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:59:14.673+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005057}
+2026-05-21T22:59:14.673+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:59:14.673+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005057}
+2026-05-21T22:59:14.673+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T22:59:14.673+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T22:59:14.673+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:59:14.673+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T22:59:14.673+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:59:14.673+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:59:14.673+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T22:59:14.673+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:59:14.674+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005942}
+2026-05-21T22:59:14.674+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T22:59:14.674+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T22:59:14.674+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005203}
+2026-05-21T22:59:14.680+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:59:14.680+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:59:14.681+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010167}
+2026-05-21T22:59:14.682+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:59:14.682+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:59:14.682+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:59:39.378+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:59:39.378+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:59:39.379+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:59:39.379+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:59:39.379+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T22:59:39.379+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:59:39.379+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:59:39.379+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T22:59:39.379+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0011314}
+2026-05-21T22:59:39.379+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T22:59:39.379+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000555}
+2026-05-21T22:59:39.379+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T22:59:39.379+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0011314}
+2026-05-21T22:59:39.379+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T22:59:39.379+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T22:59:39.379+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000555}
+2026-05-21T22:59:39.380+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0011075}
+2026-05-21T22:59:39.380+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0011075}
+2026-05-21T22:59:39.383+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:59:39.383+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:59:39.383+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:59:39.383+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:59:39.384+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005036}
+2026-05-21T22:59:39.384+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005036}
+2026-05-21T22:59:39.385+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:59:39.385+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T22:59:39.385+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T22:59:39.385+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T22:59:39.385+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:59:39.385+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T22:59:39.385+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T22:59:39.385+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T22:59:39.385+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005066}
+2026-05-21T22:59:39.385+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:59:39.385+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:59:39.385+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005066}
+2026-05-21T22:59:39.389+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:59:39.390+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:59:39.390+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010029}
+2026-05-21T22:59:39.391+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:59:39.391+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:59:39.391+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:59:47.674+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:59:47.674+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:59:47.674+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:59:47.674+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:59:47.674+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T22:59:47.674+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:59:47.674+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T22:59:47.674+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T22:59:47.674+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T22:59:47.674+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T22:59:47.674+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005039}
+2026-05-21T22:59:47.674+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005039}
+2026-05-21T22:59:47.674+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:59:47.674+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:59:47.674+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:59:47.675+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T22:59:47.675+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005693}
+2026-05-21T22:59:47.675+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005693}
+2026-05-21T22:59:47.678+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:59:47.678+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T22:59:47.678+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:59:47.678+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:59:47.679+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T22:59:47.679+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T22:59:47.679+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0006647}
+2026-05-21T22:59:47.679+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T22:59:47.679+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T22:59:47.679+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T22:59:47.679+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:59:47.679+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T22:59:47.679+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000519}
+2026-05-21T22:59:47.679+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T22:59:47.679+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T22:59:47.679+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000519}
+2026-05-21T22:59:47.679+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T22:59:47.680+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005242}
+2026-05-21T22:59:47.683+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:59:47.683+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:59:47.683+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0007062}
+2026-05-21T22:59:47.683+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T22:59:47.684+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T22:59:47.684+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005198}
+2026-05-21T23:00:23.484+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T23:00:23.484+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T23:00:23.484+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005062}
+2026-05-21T23:00:23.485+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T23:00:23.485+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T23:00:23.485+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T23:00:25.227+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T23:00:25.227+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T23:00:25.227+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005037}
+2026-05-21T23:00:25.478+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T23:00:25.478+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T23:00:25.479+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005046}
+2026-05-21T23:00:25.740+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T23:00:25.741+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T23:00:25.741+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0009962}
+2026-05-21T23:00:25.989+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T23:00:25.989+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T23:00:25.990+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005395}
+2026-05-21T23:00:26.350+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T23:00:26.352+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T23:00:26.352+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0015045}
+2026-05-21T23:00:26.990+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T23:00:26.991+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T23:00:26.991+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005033}
+2026-05-21T23:00:27.329+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T23:00:27.330+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T23:00:27.330+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.001004}
+2026-05-21T23:00:27.596+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T23:00:27.596+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T23:00:27.596+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T23:00:28.135+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T23:00:28.135+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T23:00:28.135+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T23:00:31.449+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T23:00:31.451+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T23:00:31.451+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0021337}
+2026-05-21T23:00:33.938+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T23:00:33.939+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T23:00:33.939+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000506}
+2026-05-21T23:01:34.068+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T23:01:34.068+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T23:01:34.068+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T23:01:34.067+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T23:01:34.068+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T23:01:34.069+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T23:01:34.069+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005499}
+2026-05-21T23:01:34.069+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T23:01:34.069+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T23:01:34.069+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T23:01:34.069+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T23:01:34.069+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T23:01:34.069+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T23:01:34.069+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0011095}
+2026-05-21T23:01:34.069+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0011095}
+2026-05-21T23:01:34.070+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010783}
+2026-05-21T23:01:34.069+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0011095}
+2026-05-21T23:01:34.069+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0026143}
+2026-05-21T23:01:34.073+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T23:01:34.073+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T23:01:34.073+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T23:01:34.073+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T23:01:34.073+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T23:01:34.073+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T23:01:34.073+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T23:01:34.074+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T23:01:34.073+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T23:01:34.073+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T23:01:34.074+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010543}
+2026-05-21T23:01:34.074+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010543}
+2026-05-21T23:01:34.074+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T23:01:34.074+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010543}
+2026-05-21T23:01:34.074+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T23:01:34.075+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T23:01:34.075+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010644}
+2026-05-21T23:01:34.075+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010467}
+2026-05-21T23:01:34.079+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T23:01:34.080+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T23:01:34.080+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0006722}
+2026-05-21T23:01:34.080+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T23:01:34.080+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T23:01:34.080+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T23:02:16.554+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T23:02:16.554+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T23:02:16.555+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T23:02:16.555+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T23:02:16.555+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T23:02:16.555+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T23:02:16.555+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T23:02:16.555+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T23:02:16.555+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T23:02:16.555+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005049}
+2026-05-21T23:02:16.555+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T23:02:16.555+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T23:02:16.555+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010302}
+2026-05-21T23:02:16.555+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005253}
+2026-05-21T23:02:16.555+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T23:02:16.555+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005253}
+2026-05-21T23:02:16.555+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005253}
+2026-05-21T23:02:16.556+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0010513}
+2026-05-21T23:02:16.558+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T23:02:16.558+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T23:02:16.558+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T23:02:16.558+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-21T23:02:16.558+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-21T23:02:16.558+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-21T23:02:16.559+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-21T23:02:16.559+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-21T23:02:16.559+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-21T23:02:16.559+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-21T23:02:16.559+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-21T23:02:16.559+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005242}
+2026-05-21T23:02:16.559+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T23:02:16.559+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005242}
+2026-05-21T23:02:16.559+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005242}
+2026-05-21T23:02:16.559+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T23:02:16.559+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T23:02:16.559+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005201}
+2026-05-21T23:02:16.562+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T23:02:16.562+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T23:02:16.562+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T23:02:16.563+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-21T23:02:16.563+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-21T23:02:16.564+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005203}
+2026-05-21T23:02:17.469+0400	INFO	models-service/model_handler.go:94	get model by id request	{"model_id": 21}
+2026-05-21T23:02:17.470+0400	INFO	models-service/model_handler.go:109	model fetched	{"model_id": 21, "title": "Forest"}
+2026-05-21T23:02:17.470+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models/21", "status": 200, "client_ip": "::1", "duration": 0.0010028}
+2026-05-21T23:02:17.471+0400	INFO	models-service/model_handler.go:94	get model by id request	{"model_id": 21}
+2026-05-21T23:02:17.471+0400	INFO	models-service/model_handler.go:109	model fetched	{"model_id": 21, "title": "Forest"}
+2026-05-21T23:02:17.471+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models/21", "status": 200, "client_ip": "::1", "duration": 0.000509}
+2026-05-21T23:02:17.475+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T23:02:17.475+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T23:02:17.475+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T23:02:17.476+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-21T23:02:17.476+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-21T23:02:17.476+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-23T00:12:53.798+0400	INFO	models-service/main.go:23	starting models service
+2026-05-23T00:12:53.865+0400	INFO	models-service/postgres.go:25	postgres connection pool created
+2026-05-23T00:12:53.865+0400	INFO	models-service/main.go:31	database connected
+2026-05-23T00:12:53.866+0400	INFO	models-service/main.go:39	models service running	{"url": "http://localhost:8081"}
+2026-05-23T00:13:22.999+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-23T00:13:22.999+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-23T00:13:22.999+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-23T00:13:22.999+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-23T00:13:22.999+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-23T00:13:22.999+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-23T00:13:23.062+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-23T00:13:23.062+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-23T00:13:23.062+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-23T00:13:23.062+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-23T00:13:23.062+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-23T00:13:23.062+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-23T00:13:23.064+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0644417}
+2026-05-23T00:13:23.063+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.063925}
+2026-05-23T00:13:23.063+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.063925}
+2026-05-23T00:13:23.063+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.063925}
+2026-05-23T00:13:23.063+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.063925}
+2026-05-23T00:13:23.063+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.063925}
+2026-05-23T00:13:23.066+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-23T00:13:23.066+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-23T00:13:23.066+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.000545}
+2026-05-23T00:13:23.067+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "locations"}
+2026-05-23T00:13:23.069+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "locations", "count": 10}
+2026-05-23T00:13:23.069+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0015101}
+2026-05-23T00:13:23.069+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "items"}
+2026-05-23T00:13:23.069+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "characters"}
+2026-05-23T00:13:23.069+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "transport"}
+2026-05-23T00:13:23.069+0400	INFO	models-service/model_handler.go:37	get models by category request	{"category": "architectures"}
+2026-05-23T00:13:23.069+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "items", "count": 9}
+2026-05-23T00:13:23.069+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "characters", "count": 15}
+2026-05-23T00:13:23.070+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005148}
+2026-05-23T00:13:23.070+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-23T00:13:23.070+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "transport", "count": 9}
+2026-05-23T00:13:23.070+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0011853}
+2026-05-23T00:13:23.071+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-23T00:13:23.070+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "architectures", "count": 11}
+2026-05-23T00:13:23.070+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0005148}
+2026-05-23T00:13:23.071+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0017911}
+2026-05-23T00:13:23.071+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0.0018963}
+2026-05-23T00:13:23.072+0400	INFO	models-service/model_handler.go:43	get all models request
+2026-05-23T00:13:23.072+0400	INFO	models-service/model_handler.go:60	models fetched	{"category": "", "count": 54}
+2026-05-23T00:13:23.072+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/models", "status": 200, "client_ip": "::1", "duration": 0}

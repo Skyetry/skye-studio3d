@@ -1,0 +1,93 @@
+basePath: /
+definitions:
+  main.Model:
+    properties:
+      category:
+        type: string
+      comments:
+        type: integer
+      discountPrice:
+        type: integer
+      id:
+        type: integer
+      imageUrl:
+        type: string
+      isDiscounted:
+        type: boolean
+      price:
+        type: integer
+      stars:
+        type: integer
+      title:
+        type: string
+      views:
+        type: integer
+    type: object
+host: localhost:8081
+info:
+  contact: {}
+  description: API для получения 3D-моделей и фильтрации по категориям.
+  title: Skye Studio3D Models API
+  version: "1.0"
+paths:
+  /models:
+    get:
+      description: Возвращает все 3D-модели. Можно передать query-параметр category
+        для фильтрации по категории.
+      parameters:
+      - description: Категория модели
+        in: query
+        name: category
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            items:
+              $ref: '#/definitions/main.Model'
+            type: array
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Получить список моделей
+      tags:
+      - models
+  /models/{id}:
+    get:
+      description: Возвращает одну 3D-модель по её ID
+      parameters:
+      - description: ID модели
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/main.Model'
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+        "404":
+          description: Not Found
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Получить модель по ID
+      tags:
+      - models
+schemes:
+- http
+swagger: "2.0"

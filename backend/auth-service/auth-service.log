@@ -1,0 +1,43 @@
+2026-05-21T15:26:29.486+0400	INFO	auth-service/main.go:17	starting auth service
+2026-05-21T15:26:29.506+0400	INFO	auth-service/config.go:23	environment loaded
+2026-05-21T15:26:29.541+0400	INFO	auth-service/postgres.go:25	postgres connection pool created
+2026-05-21T15:26:29.541+0400	INFO	auth-service/main.go:27	database connected
+2026-05-21T15:26:29.542+0400	INFO	auth-service/main.go:44	auth service running	{"url": "http://localhost:8080"}
+2026-05-21T15:39:54.875+0400	INFO	auth-service/auth_handler.go:86	login attempt	{"email": "test2@mail.com"}
+2026-05-21T15:39:54.878+0400	WARN	auth-service/auth_handler.go:96	login failed	{"email": "test2@mail.com", "error": "invalid credentials"}
+2026-05-21T15:39:54.878+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "POST", "path": "/auth/login", "status": 401, "client_ip": "::1", "duration": 0.004082}
+2026-05-21T15:40:11.651+0400	INFO	auth-service/auth_handler.go:41	register attempt	{"email": "test2@mail.com", "name": "defaultUser"}
+2026-05-21T15:40:11.705+0400	INFO	auth-service/user_repository.go:47	user inserted into database	{"email": "test2@mail.com", "role": "user"}
+2026-05-21T15:40:11.705+0400	INFO	auth-service/auth_handler.go:64	user registered	{"email": "test2@mail.com", "name": "defaultUser"}
+2026-05-21T15:40:11.705+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "POST", "path": "/auth/register", "status": 201, "client_ip": "::1", "duration": 0.0541668}
+2026-05-21T15:40:11.708+0400	INFO	auth-service/auth_handler.go:86	login attempt	{"email": "test2@mail.com"}
+2026-05-21T15:40:11.754+0400	INFO	auth-service/auth_handler.go:120	user logged in	{"email": "test2@mail.com", "role": "user"}
+2026-05-21T15:40:11.754+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "POST", "path": "/auth/login", "status": 200, "client_ip": "::1", "duration": 0.0459615}
+2026-05-21T15:40:57.271+0400	INFO	auth-service/auth_handler.go:86	login attempt	{"email": "test@mail.com"}
+2026-05-21T15:40:57.319+0400	INFO	auth-service/auth_handler.go:120	user logged in	{"email": "test@mail.com", "role": "admin"}
+2026-05-21T15:40:57.319+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "POST", "path": "/auth/login", "status": 200, "client_ip": "::1", "duration": 0.0480056}
+2026-05-21T16:40:14.844+0400	INFO	auth-service/main.go:27	starting auth service
+2026-05-21T16:40:14.867+0400	INFO	auth-service/config.go:23	environment loaded
+2026-05-21T16:40:14.906+0400	INFO	auth-service/postgres.go:25	postgres connection pool created
+2026-05-21T16:40:14.906+0400	INFO	auth-service/main.go:37	database connected
+2026-05-21T16:40:14.906+0400	INFO	auth-service/main.go:56	auth service running	{"url": "http://localhost:8080"}
+2026-05-21T16:40:29.908+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/index.html", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:40:29.952+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-ui.css", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:40:29.952+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/index.css", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:40:29.959+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-ui-standalone-preset.js", "status": 200, "client_ip": "::1", "duration": 0.001033}
+2026-05-21T16:40:29.960+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-initializer.js", "status": 200, "client_ip": "::1", "duration": 0.0005228}
+2026-05-21T16:40:29.965+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-ui-bundle.js", "status": 200, "client_ip": "::1", "duration": 0.0069841}
+2026-05-21T16:40:30.054+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/doc.json", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:40:30.084+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/favicon-32x32.png", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:25.870+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/index.html", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:25.906+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-ui.css", "status": 304, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:25.907+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/index.css", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:25.908+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-ui-bundle.js", "status": 304, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:25.908+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-ui-standalone-preset.js", "status": 304, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:25.908+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-initializer.js", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:25.996+0400	INFO	auth-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/doc.json", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:52:38.111+0400	INFO	auth-service/main.go:23	starting auth service
+2026-05-21T22:52:38.134+0400	INFO	auth-service/config.go:23	environment loaded
+2026-05-21T22:52:38.175+0400	INFO	auth-service/postgres.go:25	postgres connection pool created
+2026-05-21T22:52:38.175+0400	INFO	auth-service/main.go:33	database connected
+2026-05-21T22:52:38.176+0400	INFO	auth-service/main.go:41	auth service running	{"url": "http://localhost:8080"}

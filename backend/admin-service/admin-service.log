@@ -1,0 +1,422 @@
+2026-05-21T15:00:48.580+0400	INFO	admin-service/main.go:21	starting admin service	{"port": "8083"}
+2026-05-21T15:00:48.597+0400	INFO	admin-service/main.go:31	database connected
+2026-05-21T15:00:48.598+0400	INFO	admin-service/main.go:92	admin service running	{"url": "http://localhost:8083"}
+2026-05-21T15:04:52.287+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T15:04:52.288+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T15:04:52.288+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T15:04:52.288+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T15:04:52.336+0400	INFO	admin-service/admin_handler.go:202	admin fetched models	{"count": 54}
+2026-05-21T15:04:52.337+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0.0480713}
+2026-05-21T15:04:52.337+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T15:04:52.338+0400	INFO	admin-service/admin_handler.go:202	admin fetched models	{"count": 54}
+2026-05-21T15:04:52.339+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0.0017061}
+2026-05-21T15:04:52.339+0400	INFO	admin-service/admin_handler.go:34	admin fetched users	{"count": 1}
+2026-05-21T15:04:52.339+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0.0519254}
+2026-05-21T15:04:52.340+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T15:04:52.340+0400	INFO	admin-service/admin_handler.go:34	admin fetched users	{"count": 1}
+2026-05-21T15:04:52.340+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0.0005218}
+2026-05-21T15:04:52.345+0400	INFO	admin-service/admin_handler.go:90	admin fetched orders	{"count": 3}
+2026-05-21T15:04:52.345+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0561643}
+2026-05-21T15:04:52.345+0400	INFO	admin-service/admin_handler.go:146	admin fetched custom orders	{"count": 1}
+2026-05-21T15:04:52.345+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0572039}
+2026-05-21T15:04:52.346+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T15:04:52.346+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T15:04:52.347+0400	INFO	admin-service/admin_handler.go:146	admin fetched custom orders	{"count": 1}
+2026-05-21T15:04:52.347+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.000923}
+2026-05-21T15:04:52.348+0400	INFO	admin-service/admin_handler.go:90	admin fetched orders	{"count": 3}
+2026-05-21T15:04:52.348+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0019425}
+2026-05-21T15:04:55.270+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders/1/status"}
+2026-05-21T15:04:55.271+0400	INFO	admin-service/admin_service.go:130	custom order status updated	{"custom_order_id": 1, "status": "in_progress"}
+2026-05-21T15:04:55.272+0400	INFO	admin-service/admin_handler.go:185	admin updated custom order status	{"custom_order_id": 1, "status": "in_progress"}
+2026-05-21T15:04:55.272+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "PATCH", "path": "/admin/custom-orders/1/status", "status": 200, "client_ip": "::1", "duration": 0.001658}
+2026-05-21T15:04:55.275+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T15:04:55.276+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T15:04:55.276+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T15:04:55.276+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T15:04:55.276+0400	INFO	admin-service/admin_handler.go:146	admin fetched custom orders	{"count": 1}
+2026-05-21T15:04:55.276+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0005053}
+2026-05-21T15:04:55.276+0400	INFO	admin-service/admin_handler.go:202	admin fetched models	{"count": 54}
+2026-05-21T15:04:55.276+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0.0005053}
+2026-05-21T15:04:55.277+0400	INFO	admin-service/admin_handler.go:34	admin fetched users	{"count": 1}
+2026-05-21T15:04:55.277+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0.0025384}
+2026-05-21T15:04:55.279+0400	INFO	admin-service/admin_handler.go:90	admin fetched orders	{"count": 3}
+2026-05-21T15:04:55.279+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0039101}
+2026-05-21T15:04:55.914+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders/1/status"}
+2026-05-21T15:04:55.918+0400	INFO	admin-service/admin_service.go:130	custom order status updated	{"custom_order_id": 1, "status": "pending"}
+2026-05-21T15:04:55.918+0400	INFO	admin-service/admin_handler.go:185	admin updated custom order status	{"custom_order_id": 1, "status": "pending"}
+2026-05-21T15:04:55.918+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "PATCH", "path": "/admin/custom-orders/1/status", "status": 200, "client_ip": "::1", "duration": 0.0037872}
+2026-05-21T15:04:55.921+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T15:04:55.921+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T15:04:55.921+0400	INFO	admin-service/admin_handler.go:34	admin fetched users	{"count": 1}
+2026-05-21T15:04:55.921+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T15:04:55.921+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T15:04:55.921+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T15:04:55.922+0400	INFO	admin-service/admin_handler.go:146	admin fetched custom orders	{"count": 1}
+2026-05-21T15:04:55.922+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0005037}
+2026-05-21T15:04:55.923+0400	INFO	admin-service/admin_handler.go:90	admin fetched orders	{"count": 3}
+2026-05-21T15:04:55.923+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0016418}
+2026-05-21T15:04:55.924+0400	INFO	admin-service/admin_handler.go:202	admin fetched models	{"count": 54}
+2026-05-21T15:04:55.924+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0.0027008}
+2026-05-21T15:26:21.100+0400	INFO	admin-service/main.go:21	starting admin service	{"port": "8083"}
+2026-05-21T15:26:21.117+0400	INFO	admin-service/main.go:31	database connected
+2026-05-21T15:26:21.118+0400	INFO	admin-service/main.go:92	admin service running	{"url": "http://localhost:8083"}
+2026-05-21T15:40:58.416+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T15:40:58.416+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T15:40:58.417+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T15:40:58.417+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T15:40:58.460+0400	INFO	admin-service/admin_handler.go:202	admin fetched models	{"count": 54}
+2026-05-21T15:40:58.460+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0.0433235}
+2026-05-21T15:40:58.462+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T15:40:58.463+0400	INFO	admin-service/admin_handler.go:202	admin fetched models	{"count": 54}
+2026-05-21T15:40:58.463+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0.0005158}
+2026-05-21T15:40:58.463+0400	INFO	admin-service/admin_handler.go:146	admin fetched custom orders	{"count": 1}
+2026-05-21T15:40:58.463+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0464937}
+2026-05-21T15:40:58.464+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T15:40:58.464+0400	INFO	admin-service/admin_handler.go:146	admin fetched custom orders	{"count": 1}
+2026-05-21T15:40:58.464+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0005138}
+2026-05-21T15:40:58.466+0400	INFO	admin-service/admin_handler.go:34	admin fetched users	{"count": 2}
+2026-05-21T15:40:58.466+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0.0499582}
+2026-05-21T15:40:58.467+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T15:40:58.467+0400	INFO	admin-service/admin_handler.go:34	admin fetched users	{"count": 2}
+2026-05-21T15:40:58.467+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T15:40:58.488+0400	INFO	admin-service/admin_handler.go:90	admin fetched orders	{"count": 3}
+2026-05-21T15:40:58.489+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0727738}
+2026-05-21T15:40:58.489+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T15:40:58.490+0400	INFO	admin-service/admin_handler.go:90	admin fetched orders	{"count": 3}
+2026-05-21T15:40:58.490+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0006366}
+2026-05-21T15:41:08.593+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders/1/status"}
+2026-05-21T15:41:08.595+0400	INFO	admin-service/admin_service.go:130	custom order status updated	{"custom_order_id": 1, "status": "in_progress"}
+2026-05-21T15:41:08.595+0400	INFO	admin-service/admin_handler.go:185	admin updated custom order status	{"custom_order_id": 1, "status": "in_progress"}
+2026-05-21T15:41:08.595+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "PATCH", "path": "/admin/custom-orders/1/status", "status": 200, "client_ip": "::1", "duration": 0.0024819}
+2026-05-21T15:41:08.598+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T15:41:08.598+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T15:41:08.598+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T15:41:08.598+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T15:41:08.599+0400	INFO	admin-service/admin_handler.go:34	admin fetched users	{"count": 2}
+2026-05-21T15:41:08.600+0400	INFO	admin-service/admin_handler.go:146	admin fetched custom orders	{"count": 1}
+2026-05-21T15:41:08.600+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0.0015488}
+2026-05-21T15:41:08.600+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0015488}
+2026-05-21T15:41:08.600+0400	INFO	admin-service/admin_handler.go:202	admin fetched models	{"count": 54}
+2026-05-21T15:41:08.600+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0.0015488}
+2026-05-21T15:41:08.601+0400	INFO	admin-service/admin_handler.go:90	admin fetched orders	{"count": 3}
+2026-05-21T15:41:08.601+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0031791}
+2026-05-21T15:41:13.981+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders/1/status"}
+2026-05-21T15:41:13.983+0400	INFO	admin-service/admin_service.go:130	custom order status updated	{"custom_order_id": 1, "status": "pending"}
+2026-05-21T15:41:13.983+0400	INFO	admin-service/admin_handler.go:185	admin updated custom order status	{"custom_order_id": 1, "status": "pending"}
+2026-05-21T15:41:13.983+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "PATCH", "path": "/admin/custom-orders/1/status", "status": 200, "client_ip": "::1", "duration": 0.0018235}
+2026-05-21T15:41:13.987+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T15:41:13.987+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T15:41:13.987+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T15:41:13.987+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T15:41:13.988+0400	INFO	admin-service/admin_handler.go:146	admin fetched custom orders	{"count": 1}
+2026-05-21T15:41:13.988+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0005686}
+2026-05-21T15:41:13.989+0400	INFO	admin-service/admin_handler.go:34	admin fetched users	{"count": 2}
+2026-05-21T15:41:13.989+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0.0016139}
+2026-05-21T15:41:13.989+0400	INFO	admin-service/admin_handler.go:202	admin fetched models	{"count": 54}
+2026-05-21T15:41:13.989+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0.0022661}
+2026-05-21T15:41:13.990+0400	INFO	admin-service/admin_handler.go:90	admin fetched orders	{"count": 3}
+2026-05-21T15:41:13.990+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0027841}
+2026-05-21T16:27:26.724+0400	INFO	admin-service/main.go:33	starting admin service	{"port": "8083"}
+2026-05-21T16:27:26.740+0400	INFO	admin-service/main.go:43	database connected
+2026-05-21T16:27:26.741+0400	INFO	admin-service/main.go:106	admin service running	{"url": "http://localhost:8083"}
+2026-05-21T16:41:51.145+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T16:41:51.145+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T16:41:51.145+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T16:41:51.145+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T16:41:51.189+0400	INFO	admin-service/admin_handler.go:295	admin fetched models	{"count": 54}
+2026-05-21T16:41:51.189+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0.0434008}
+2026-05-21T16:41:51.189+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T16:41:51.190+0400	INFO	admin-service/admin_handler.go:295	admin fetched models	{"count": 54}
+2026-05-21T16:41:51.190+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0.000519}
+2026-05-21T16:41:51.191+0400	INFO	admin-service/admin_handler.go:214	admin fetched custom orders	{"count": 1}
+2026-05-21T16:41:51.192+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0471274}
+2026-05-21T16:41:51.192+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T16:41:51.192+0400	INFO	admin-service/admin_handler.go:214	admin fetched custom orders	{"count": 1}
+2026-05-21T16:41:51.192+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:41:51.197+0400	INFO	admin-service/admin_handler.go:133	admin fetched orders	{"count": 3}
+2026-05-21T16:41:51.198+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.052993}
+2026-05-21T16:41:51.198+0400	INFO	admin-service/admin_handler.go:52	admin fetched users	{"count": 2}
+2026-05-21T16:41:51.198+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0.052993}
+2026-05-21T16:41:51.198+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T16:41:51.198+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T16:41:51.199+0400	INFO	admin-service/admin_handler.go:133	admin fetched orders	{"count": 3}
+2026-05-21T16:41:51.199+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0012031}
+2026-05-21T16:41:51.200+0400	INFO	admin-service/admin_handler.go:52	admin fetched users	{"count": 2}
+2026-05-21T16:41:51.200+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0.001853}
+2026-05-21T16:43:16.157+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/index.html", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:16.189+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/index.css", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:16.189+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-ui.css", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:16.191+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-initializer.js", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:16.193+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-ui-standalone-preset.js", "status": 200, "client_ip": "::1", "duration": 0.0036294}
+2026-05-21T16:43:16.194+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/swagger-ui-bundle.js", "status": 200, "client_ip": "::1", "duration": 0.0046641}
+2026-05-21T16:43:16.283+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/doc.json", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:43:16.289+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/swagger/favicon-32x32.png", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T16:59:29.417+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T16:59:29.417+0400	INFO	admin-service/admin_handler.go:52	admin fetched users	{"count": 2}
+2026-05-21T16:59:29.417+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0.0005049}
+2026-05-21T16:59:29.418+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T16:59:29.418+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T16:59:29.418+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T16:59:29.418+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T16:59:29.418+0400	INFO	admin-service/admin_handler.go:295	admin fetched models	{"count": 54}
+2026-05-21T16:59:29.419+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0.0010767}
+2026-05-21T16:59:29.419+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T16:59:29.419+0400	INFO	admin-service/admin_handler.go:214	admin fetched custom orders	{"count": 1}
+2026-05-21T16:59:29.419+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0015927}
+2026-05-21T16:59:29.420+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T16:59:29.421+0400	INFO	admin-service/admin_handler.go:214	admin fetched custom orders	{"count": 1}
+2026-05-21T16:59:29.421+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0005951}
+2026-05-21T16:59:29.421+0400	INFO	admin-service/admin_handler.go:133	admin fetched orders	{"count": 3}
+2026-05-21T16:59:29.421+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0027805}
+2026-05-21T16:59:29.421+0400	INFO	admin-service/admin_handler.go:295	admin fetched models	{"count": 54}
+2026-05-21T16:59:29.421+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0.001708}
+2026-05-21T16:59:29.422+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T16:59:29.425+0400	INFO	admin-service/admin_handler.go:133	admin fetched orders	{"count": 3}
+2026-05-21T16:59:29.425+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0030889}
+2026-05-21T16:59:29.554+0400	INFO	admin-service/admin_handler.go:52	admin fetched users	{"count": 2}
+2026-05-21T16:59:29.554+0400	INFO	admin-service/request_logger.go:16	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0.1352204}
+2026-05-21T22:52:56.638+0400	INFO	admin-service/main.go:28	starting admin service	{"port": "8083"}
+2026-05-21T22:52:56.658+0400	INFO	admin-service/main.go:38	database connected
+2026-05-21T22:52:56.659+0400	INFO	admin-service/main.go:46	admin service running	{"url": "http://localhost:8083"}
+2026-05-21T22:53:03.448+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T22:53:03.448+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T22:53:03.449+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T22:53:03.449+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T22:53:03.502+0400	INFO	admin-service/admin_handler.go:214	admin fetched custom orders	{"count": 1}
+2026-05-21T22:53:03.502+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0525248}
+2026-05-21T22:53:03.502+0400	INFO	admin-service/admin_handler.go:52	admin fetched users	{"count": 2}
+2026-05-21T22:53:03.502+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0.0545503}
+2026-05-21T22:53:03.502+0400	INFO	admin-service/admin_handler.go:295	admin fetched models	{"count": 54}
+2026-05-21T22:53:03.503+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0.0535651}
+2026-05-21T22:53:03.503+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T22:53:03.503+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T22:53:03.503+0400	INFO	admin-service/admin_handler.go:214	admin fetched custom orders	{"count": 1}
+2026-05-21T22:53:03.503+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0005146}
+2026-05-21T22:53:03.504+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T22:53:03.505+0400	INFO	admin-service/admin_handler.go:52	admin fetched users	{"count": 2}
+2026-05-21T22:53:03.505+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0.002073}
+2026-05-21T22:53:03.505+0400	INFO	admin-service/admin_handler.go:295	admin fetched models	{"count": 54}
+2026-05-21T22:53:03.506+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0.0020331}
+2026-05-21T22:53:03.506+0400	INFO	admin-service/admin_handler.go:133	admin fetched orders	{"count": 3}
+2026-05-21T22:53:03.507+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0586888}
+2026-05-21T22:53:03.507+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T22:53:03.508+0400	INFO	admin-service/admin_handler.go:133	admin fetched orders	{"count": 3}
+2026-05-21T22:53:03.508+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0005491}
+2026-05-21T22:53:20.380+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T22:53:20.382+0400	INFO	admin-service/admin_handler.go:52	admin fetched users	{"count": 2}
+2026-05-21T22:53:20.382+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0.0034936}
+2026-05-21T22:53:20.383+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T22:53:20.383+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T22:53:20.383+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T22:53:20.384+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T22:53:20.384+0400	INFO	admin-service/admin_handler.go:214	admin fetched custom orders	{"count": 1}
+2026-05-21T22:53:20.384+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0005043}
+2026-05-21T22:53:20.384+0400	INFO	admin-service/admin_handler.go:133	admin fetched orders	{"count": 3}
+2026-05-21T22:53:20.384+0400	INFO	admin-service/admin_handler.go:295	admin fetched models	{"count": 54}
+2026-05-21T22:53:20.384+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0010272}
+2026-05-21T22:53:20.384+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0.0010272}
+2026-05-21T22:53:20.385+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T22:53:20.386+0400	INFO	admin-service/admin_handler.go:52	admin fetched users	{"count": 2}
+2026-05-21T22:53:20.386+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0.0020991}
+2026-05-21T22:53:20.386+0400	INFO	admin-service/admin_handler.go:214	admin fetched custom orders	{"count": 1}
+2026-05-21T22:53:20.386+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0010555}
+2026-05-21T22:53:20.387+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T22:53:20.388+0400	INFO	admin-service/admin_handler.go:295	admin fetched models	{"count": 54}
+2026-05-21T22:53:20.388+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0.0006571}
+2026-05-21T22:53:20.390+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T22:53:20.392+0400	INFO	admin-service/admin_handler.go:133	admin fetched orders	{"count": 3}
+2026-05-21T22:53:20.392+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0027278}
+2026-05-21T22:58:27.017+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T22:58:27.017+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T22:58:27.017+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T22:58:27.017+0400	INFO	admin-service/admin_handler.go:52	admin fetched users	{"count": 2}
+2026-05-21T22:58:27.017+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T22:58:27.017+0400	INFO	admin-service/admin_handler.go:214	admin fetched custom orders	{"count": 1}
+2026-05-21T22:58:27.018+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0.0011882}
+2026-05-21T22:58:27.018+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0011882}
+2026-05-21T22:58:27.018+0400	INFO	admin-service/admin_handler.go:295	admin fetched models	{"count": 54}
+2026-05-21T22:58:27.018+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0.0012024}
+2026-05-21T22:58:27.019+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T22:58:27.020+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T22:58:27.020+0400	INFO	admin-service/admin_handler.go:133	admin fetched orders	{"count": 3}
+2026-05-21T22:58:27.020+0400	INFO	admin-service/admin_handler.go:52	admin fetched users	{"count": 2}
+2026-05-21T22:58:27.020+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0028687}
+2026-05-21T22:58:27.020+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0.0005102}
+2026-05-21T22:58:27.020+0400	INFO	admin-service/admin_handler.go:214	admin fetched custom orders	{"count": 1}
+2026-05-21T22:58:27.020+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0005379}
+2026-05-21T22:58:27.020+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T22:58:27.020+0400	INFO	admin-service/admin_handler.go:295	admin fetched models	{"count": 54}
+2026-05-21T22:58:27.020+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-21T22:58:27.021+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T22:58:27.022+0400	INFO	admin-service/admin_handler.go:133	admin fetched orders	{"count": 3}
+2026-05-21T22:58:27.022+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0016794}
+2026-05-21T23:00:36.519+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T23:00:36.520+0400	INFO	admin-service/admin_handler.go:52	admin fetched users	{"count": 2}
+2026-05-21T23:00:36.520+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0.0010039}
+2026-05-21T23:00:36.521+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T23:00:36.521+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T23:00:36.521+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/users"}
+2026-05-21T23:00:36.521+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T23:00:36.522+0400	INFO	admin-service/admin_handler.go:52	admin fetched users	{"count": 2}
+2026-05-21T23:00:36.522+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 200, "client_ip": "::1", "duration": 0.0005203}
+2026-05-21T23:00:36.522+0400	INFO	admin-service/admin_handler.go:133	admin fetched orders	{"count": 3}
+2026-05-21T23:00:36.522+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0015687}
+2026-05-21T23:00:36.523+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/orders"}
+2026-05-21T23:00:36.523+0400	INFO	admin-service/admin_handler.go:214	admin fetched custom orders	{"count": 1}
+2026-05-21T23:00:36.523+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.0021173}
+2026-05-21T23:00:36.523+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/custom-orders"}
+2026-05-21T23:00:36.524+0400	INFO	admin-service/admin_handler.go:214	admin fetched custom orders	{"count": 1}
+2026-05-21T23:00:36.524+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 200, "client_ip": "::1", "duration": 0.001091}
+2026-05-21T23:00:36.525+0400	INFO	admin-service/admin_handler.go:133	admin fetched orders	{"count": 3}
+2026-05-21T23:00:36.525+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 200, "client_ip": "::1", "duration": 0.0021365}
+2026-05-21T23:00:36.557+0400	INFO	admin-service/admin_handler.go:295	admin fetched models	{"count": 54}
+2026-05-21T23:00:36.557+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0.0357217}
+2026-05-21T23:00:36.557+0400	INFO	admin-service/admin_middleware.go:80	admin access granted	{"email": "test@mail.com", "role": "admin", "path": "/admin/models"}
+2026-05-21T23:00:36.557+0400	INFO	admin-service/admin_handler.go:295	admin fetched models	{"count": 54}
+2026-05-21T23:00:36.557+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 200, "client_ip": "::1", "duration": 0}
+2026-05-23T00:11:58.343+0400	INFO	admin-service/main.go:28	starting admin service	{"port": "8083"}
+2026-05-23T00:11:58.364+0400	INFO	admin-service/main.go:38	database connected
+2026-05-23T00:11:58.366+0400	INFO	admin-service/main.go:46	admin service running	{"url": "http://localhost:8083"}
+2026-05-23T00:13:22.999+0400	INFO	admin-service/ws_hub.go:57	websocket client connected
+2026-05-23T00:13:53.506+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/users", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:13:53.506+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:13:53.507+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:13:53.507+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:13:53.508+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/custom-orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:13:53.508+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:13:53.508+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/models", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:13:53.508+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:13:53.509+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/users", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:13:53.509+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:13:53.510+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:13:53.510+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/custom-orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:13:53.510+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:13:53.510+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/models", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:13:53.510+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:13:53.510+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 401, "client_ip": "::1", "duration": 0.0005275}
+2026-05-23T00:13:55.688+0400	INFO	admin-service/ws_hub.go:62	websocket client disconnected
+2026-05-23T00:13:55.688+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/ws", "status": 200, "client_ip": "::1", "duration": 32.6886456}
+2026-05-23T00:13:55.774+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/users", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:13:55.774+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:13:55.774+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:13:55.774+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/custom-orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:13:55.774+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 401, "client_ip": "::1", "duration": 0.0005063}
+2026-05-23T00:13:55.774+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 401, "client_ip": "::1", "duration": 0.0005063}
+2026-05-23T00:13:55.775+0400	INFO	admin-service/ws_hub.go:57	websocket client connected
+2026-05-23T00:13:55.775+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/models", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:13:55.775+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:13:55.776+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/users", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:13:55.776+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:13:55.777+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:13:55.777+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:13:55.778+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/custom-orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:13:55.778+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/models", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:13:55.778+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:13:55.778+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:14:33.585+0400	INFO	admin-service/ws_hub.go:62	websocket client disconnected
+2026-05-23T00:14:33.585+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/ws", "status": 200, "client_ip": "::1", "duration": 37.809845}
+2026-05-23T00:14:33.751+0400	INFO	admin-service/ws_hub.go:57	websocket client connected
+2026-05-23T00:14:33.752+0400	INFO	admin-service/ws_hub.go:62	websocket client disconnected
+2026-05-23T00:14:33.752+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/ws", "status": 200, "client_ip": "::1", "duration": 0.0015825}
+2026-05-23T00:14:33.753+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/users", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:33.753+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:14:33.753+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:33.754+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 401, "client_ip": "::1", "duration": 0.0006277}
+2026-05-23T00:14:33.754+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/custom-orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:33.754+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:14:33.754+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/models", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:33.754+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:14:33.757+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/users", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:33.758+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 401, "client_ip": "::1", "duration": 0.0015046}
+2026-05-23T00:14:33.758+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:33.758+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:14:33.759+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/models", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:33.758+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/custom-orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:33.761+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 401, "client_ip": "::1", "duration": 0.0025879}
+2026-05-23T00:14:33.761+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 401, "client_ip": "::1", "duration": 0.001582}
+2026-05-23T00:14:33.763+0400	INFO	admin-service/ws_hub.go:57	websocket client connected
+2026-05-23T00:14:34.328+0400	INFO	admin-service/ws_hub.go:62	websocket client disconnected
+2026-05-23T00:14:34.328+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/ws", "status": 200, "client_ip": "::1", "duration": 0.5652035}
+2026-05-23T00:14:34.498+0400	INFO	admin-service/ws_hub.go:57	websocket client connected
+2026-05-23T00:14:34.498+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/users", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:34.498+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:14:34.499+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:34.499+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/custom-orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:34.500+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/models", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:34.500+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:14:34.500+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 401, "client_ip": "::1", "duration": 0.0005822}
+2026-05-23T00:14:34.500+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 401, "client_ip": "::1", "duration": 0.0005822}
+2026-05-23T00:14:34.502+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/users", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:34.502+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:14:34.502+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/models", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:34.502+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:14:34.503+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:34.503+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 401, "client_ip": "::1", "duration": 0.0005613}
+2026-05-23T00:14:34.503+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/custom-orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:34.503+0400	INFO	admin-service/ws_hub.go:62	websocket client disconnected
+2026-05-23T00:14:34.503+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:14:34.503+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/ws", "status": 200, "client_ip": "::1", "duration": 0.0050966}
+2026-05-23T00:14:34.514+0400	INFO	admin-service/ws_hub.go:57	websocket client connected
+2026-05-23T00:14:35.144+0400	INFO	admin-service/ws_hub.go:62	websocket client disconnected
+2026-05-23T00:14:35.144+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/ws", "status": 200, "client_ip": "::1", "duration": 0.6300958}
+2026-05-23T00:14:35.320+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/users", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:35.320+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:14:35.321+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:35.321+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:14:35.323+0400	INFO	admin-service/ws_hub.go:57	websocket client connected
+2026-05-23T00:14:35.323+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/custom-orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:35.323+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/models", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:35.323+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:14:35.323+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:14:35.324+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/users", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:35.324+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:14:35.325+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:35.325+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:14:35.325+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/models", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:35.325+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:14:35.325+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/custom-orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:14:35.325+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:15:06.789+0400	INFO	admin-service/ws_hub.go:62	websocket client disconnected
+2026-05-23T00:15:06.790+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/ws", "status": 200, "client_ip": "::1", "duration": 31.4670377}
+2026-05-23T00:15:06.970+0400	INFO	admin-service/ws_hub.go:57	websocket client connected
+2026-05-23T00:15:06.970+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/users", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:15:06.970+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:15:06.971+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:15:06.971+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:15:06.971+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/custom-orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:15:06.971+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:15:06.971+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/models", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:15:06.971+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:15:06.974+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/users", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:15:06.974+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:15:06.974+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:15:06.974+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:15:06.974+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/custom-orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:15:06.975+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 401, "client_ip": "::1", "duration": 0.0005601}
+2026-05-23T00:15:06.975+0400	INFO	admin-service/ws_hub.go:62	websocket client disconnected
+2026-05-23T00:15:06.975+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/ws", "status": 200, "client_ip": "::1", "duration": 0.0059248}
+2026-05-23T00:15:06.975+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/models", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:15:06.975+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:15:06.985+0400	INFO	admin-service/ws_hub.go:57	websocket client connected
+2026-05-23T00:15:31.540+0400	INFO	admin-service/ws_hub.go:62	websocket client disconnected
+2026-05-23T00:15:31.540+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/ws", "status": 200, "client_ip": "::1", "duration": 24.5548272}
+2026-05-23T00:15:31.722+0400	INFO	admin-service/ws_hub.go:57	websocket client connected
+2026-05-23T00:15:31.723+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/users", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:15:31.723+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 401, "client_ip": "::1", "duration": 0.0005547}
+2026-05-23T00:15:31.723+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:15:31.723+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 401, "client_ip": "::1", "duration": 0}
+2026-05-23T00:15:31.723+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/custom-orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:15:31.723+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/models", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:15:31.724+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 401, "client_ip": "::1", "duration": 0.0006715}
+2026-05-23T00:15:31.724+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 401, "client_ip": "::1", "duration": 0.0006715}
+2026-05-23T00:15:31.727+0400	INFO	admin-service/ws_hub.go:62	websocket client disconnected
+2026-05-23T00:15:31.727+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/ws", "status": 200, "client_ip": "::1", "duration": 0.0052469}
+2026-05-23T00:15:31.732+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/users", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:15:31.732+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/users", "status": 401, "client_ip": "::1", "duration": 0.0005538}
+2026-05-23T00:15:31.732+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/custom-orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:15:31.733+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/custom-orders", "status": 401, "client_ip": "::1", "duration": 0.000613}
+2026-05-23T00:15:31.732+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/orders", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:15:31.733+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/orders", "status": 401, "client_ip": "::1", "duration": 0.0016733}
+2026-05-23T00:15:31.736+0400	WARN	admin-service/admin_middleware.go:54	invalid admin token	{"path": "/admin/models", "method": "GET", "client_ip": "::1", "error": "token has invalid claims: token is expired"}
+2026-05-23T00:15:31.736+0400	INFO	admin-service/ws_hub.go:57	websocket client connected
+2026-05-23T00:15:31.736+0400	INFO	common/request_logger.go:20	http request	{"method": "GET", "path": "/admin/models", "status": 401, "client_ip": "::1", "duration": 0}

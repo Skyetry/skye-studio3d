@@ -1,0 +1,179 @@
+basePath: /
+definitions:
+  main.CustomOrder:
+    properties:
+      description:
+        type: string
+      id:
+        type: integer
+      imageUrl:
+        type: string
+      status:
+        type: string
+      userEmail:
+        type: string
+    type: object
+  main.CustomOrderErrorResponse:
+    properties:
+      error:
+        example: description is too short
+        type: string
+    type: object
+  main.CustomOrderMessageResponse:
+    properties:
+      message:
+        example: custom order created
+        type: string
+    type: object
+  main.Order:
+    properties:
+      id:
+        type: integer
+      items:
+        items:
+          $ref: '#/definitions/main.OrderItem'
+        type: array
+      status:
+        type: string
+      totalPrice:
+        type: integer
+      userEmail:
+        type: string
+    type: object
+  main.OrderErrorResponse:
+    properties:
+      error:
+        example: email is required
+        type: string
+    type: object
+  main.OrderItem:
+    properties:
+      id:
+        type: integer
+      imageUrl:
+        type: string
+      modelId:
+        type: integer
+      price:
+        type: integer
+      quantity:
+        type: integer
+      title:
+        type: string
+    type: object
+  main.OrderMessageResponse:
+    properties:
+      message:
+        example: order created
+        type: string
+    type: object
+host: localhost:8082
+info:
+  contact: {}
+  description: API для оформления заказов и индивидуальных заказов.
+  title: Skye Studio3D Orders API
+  version: "1.0"
+paths:
+  /custom-orders:
+    get:
+      description: Возвращает список индивидуальных заказов по email пользователя
+      parameters:
+      - description: Email пользователя
+        in: query
+        name: email
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            items:
+              $ref: '#/definitions/main.CustomOrder'
+            type: array
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/main.CustomOrderErrorResponse'
+      summary: Получить индивидуальные заказы пользователя
+      tags:
+      - custom-orders
+    post:
+      consumes:
+      - application/json
+      description: Создаёт заявку на индивидуальную 3D-модель
+      parameters:
+      - description: Данные индивидуального заказа
+        in: body
+        name: input
+        required: true
+        schema:
+          $ref: '#/definitions/main.CustomOrder'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/main.CustomOrderMessageResponse'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/main.CustomOrderErrorResponse'
+      summary: Создать индивидуальный заказ
+      tags:
+      - custom-orders
+  /orders:
+    get:
+      description: Возвращает список заказов по email пользователя
+      parameters:
+      - description: Email пользователя
+        in: query
+        name: email
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            items:
+              $ref: '#/definitions/main.Order'
+            type: array
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/main.OrderErrorResponse'
+      summary: Получить заказы пользователя
+      tags:
+      - orders
+    post:
+      consumes:
+      - application/json
+      description: Создаёт заказ пользователя и сохраняет позиции заказа
+      parameters:
+      - description: Данные заказа
+        in: body
+        name: input
+        required: true
+        schema:
+          $ref: '#/definitions/main.Order'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/main.OrderMessageResponse'
+        "400":
+          description: Bad Request
+          schema:
+            $ref: '#/definitions/main.OrderErrorResponse'
+      summary: Создать заказ
+      tags:
+      - orders
+schemes:
+- http
+swagger: "2.0"
